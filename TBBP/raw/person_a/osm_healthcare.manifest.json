@@ -1,0 +1,9 @@
+{
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "query": "[out:json][timeout:120];(nwr[amenity~\"^(clinic|doctors|hospital)$\"](30.65,73.5,31.8,74.85);nwr[healthcare~\"^(clinic|doctor|hospital)$\"](30.65,73.5,31.8,74.85););out center tags;",
+  "timestamp": "2026-09-07T15:43:08Z",
+  "sha256": "9f48694f6547aa911913928ae6b2574c8fd0c8fb310dcdf02538d5bdd6a93028",
+  "attribution": "OpenStreetMap contributors",
+  "licence": "ODbL 1.0",
+  "complete_inventory": false
+}

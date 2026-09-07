@@ -1,0 +1,11 @@
+{
+  "threshold_min": 20.0,
+  "ready": false,
+  "missing": [
+    "processed/facilities.gpkg",
+    "processed/study_area.gpkg",
+    "processed/demand.gpkg",
+    "processed/roads.graphml",
+    "interim/builtup.tif"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "endpoint": "https://pshealthpunjab.gov.pk/Home/BHUHospital/",
+  "requests": [
+    {
+      "district": "Lahore",
+      "page": 1,
+      "response_sha256": "1f7f7bf4441be0c3caa0c8a48b80e8ecc100937620c41cf24a555992e2f67b1d"
+    },
+    {
+      "district": "Kasur",
+      "page": 1,
+      "response_sha256": "9526b5deab48d84bde6725bb132caeb3de4548180442092657a6ee9175f6d209"
+    }
+  ],
+  "rows": 120,
+  "counts": {
+    "Kasur": 81,
+    "Lahore": 39
+  }
+}

@@ -57,7 +57,7 @@ CRS_METRIC = "EPSG:32643"  # UTM zone 43N — use whenever you need metres
 
 GRID_M = 500              # demand cell size in metres. Coarsen to 1000 if the
                           # travel-time matrix will not finish (task J1).
-THRESHOLD_MIN = 30        # a person is "covered" within this many minutes
+THRESHOLD_MIN = 20        # shared baseline: covered within this many minutes
 THRESHOLD_ALTS = [15, 45]  # extra thresholds for sensitivity (task B9)
 BUFFER_KM = 15            # facilities this far outside the area still count
 MIN_POP_PER_CELL = 5      # drop near-empty cells to keep the matrix small
