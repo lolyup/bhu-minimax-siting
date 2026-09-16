@@ -1,0 +1,11 @@
+{
+  "reference": "osm_healthcare.json",
+  "independent": true,
+  "statuses": {
+    "no_match": 116,
+    "unresolved_coordinates": 2,
+    "ambiguous": 1,
+    "matched": 1
+  },
+  "note": "OSM geocoding and OSM crosscheck share a source. Places data remains validation-only."
+}

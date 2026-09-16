@@ -1,0 +1,12 @@
+# Separate installation manifest: shared requirements.txt is not modified.
+geopandas==1.0.1
+rasterio==1.4.3
+ortools==9.11.4210
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.14.1
+networkx==3.4.2
+matplotlib==3.9.2
+requests==2.32.3
+pdfplumber==0.11.10
+pytest==9.1.1

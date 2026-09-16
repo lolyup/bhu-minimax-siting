@@ -1,0 +1,73 @@
+{
+  "baseline_minutes": 20,
+  "alternative_minutes": [
+    15,
+    45
+  ],
+  "changed": {
+    "src/config.py": {
+      "before": "1cf5e1560e16c2617f859d893fc05ed2706f0929fdf29e42171ae1677fee5c73",
+      "after": "f0f4345fee971a35ab812f11b8e91c73909f0737b79e2a55c1b0c7778b094094"
+    },
+    "src/solve/a_runtime.py": {
+      "before": "a429c7992e4ec00e13ddee8f524beb861dc83120e42d2b78cd3897bb3bdb5eb1",
+      "after": "fff5383346a165d1d767cd102af4a5cd5f72fc993d29971d97f80687196a7bda"
+    },
+    "src/solve/a6_actual_coverage.py": {
+      "before": "f1266d468360ea63b778b11324b011f2d2516b87965bae819cf16a6501ffd907",
+      "after": "3bc1fd5203226cd4fec4c8e41f14813865d2818a205a2c6ad46d29537edc6fe3"
+    },
+    "src/solve/a7_solve_exact.py": {
+      "before": "167881af67227ae5966a21d03516cb5f7c4e796f564bf9cd423340df7dc8353c",
+      "after": "d61400d41c899fb13a3ff03ba47f96f6bde0d01703e932c3337885c62b9147e0"
+    },
+    "src/solve/a8_solve_greedy.py": {
+      "before": "0a4d247e6d956c2ab10991e376efcc998c4652fa79ad535f5afe140570465964",
+      "after": "33e979825697f32c2f1fcf31430d653c7d913f135eaa43d84dc8ff2c5c0c60f0"
+    },
+    "src/solve/a9_objectives.py": {
+      "before": "e43c23e580b26519120401f35b4a7091491984400f54bed8cc671ce995f0f656",
+      "after": "af56fdbac449d85360b4d2b51a2ad98340668dc35b9d05574b188a8a7ce08b6c"
+    },
+    "src/solve/a10_maps.py": {
+      "before": "b7dce8d764d1c2c197e66d5ad42a7376bcb9c0f46161d511a2da2918b4d1e280",
+      "after": "dc21b75e4979a7f26c81bb1df7052c202552840d12b3316d35f02e0f44d5000a"
+    },
+    "src/solve/a11_web_page.py": {
+      "before": "9b5a4c472e8372cfded622a6817541a4d4b4b66be8de747b80d6bd360964d0d9",
+      "after": "175f6c165f092b710a865f245e6a41592834fe658123afc514192f7546f1bc1e"
+    },
+    "src/solve/a_pipeline.py": {
+      "before": "5145d45cc8631e32f934a601a3025c1bfcdff09902ad5756dbee0ff6daae68c4",
+      "after": "a651d1077b28fd6c074bab631d971406f7123ef9036a900f335ffd23269ec4d1"
+    },
+    "README.md": {
+      "before": "f696811b5a4efc57503f0aefa666c5931415b04f539d44a10ad7d2e8ba2d3b3d",
+      "after": "f122e19b904103333fc3afedac6312762b551785b368a2c7111f8fc1408d77e1"
+    },
+    "person_a/README.md": {
+      "before": "f0545c2739e43c2e1139bf32b4f1ba70d1174fe31dddff20f9e460a753b43910",
+      "after": "a4928403cddf26586e7f0a777cf153961563b7114d8c29b03039e2c95dd594a2"
+    },
+    "notes/threshold-sync.md": {
+      "before": null,
+      "after": "239dd5d5dac0f45a1d11f191f59394a61facaa747e6568015ffe1b2b28f17605"
+    }
+  },
+  "person_b_and_helpers_unchanged": {
+    "src\\terrain\\b1_study_area.py": "2ebfd95eab9ec77cd72584d5624ef9197065deca45717e49ab07333ab89a138a",
+    "src\\terrain\\b2_population.py": "740f5bf0421d5113786c1f7db42041af71b5cad66b0c00fee1c24c568e55ce86",
+    "src\\terrain\\b3_builtup.py": "18a6ceac337aaf85c6d9afb084af965d18afecb10fcaeff979b3f4b8ff7f6ca9",
+    "src\\terrain\\b4_wealth.py": "dfec265a8f99f96944bfca9e8c5acc9f85df2fcbaf19d3c0f8fb3a85a0b05d77",
+    "src\\terrain\\b5_demand_grid.py": "af4dbeb62fb4701c1098b22b8889486f479df92dc4eae2a0d8b65b24cea3e45a",
+    "src\\terrain\\b6_roads.py": "d368592fa95d4c38f24f8428024dc034b6502397b6974feef122ac5e7e9e3c68",
+    "src\\terrain\\b7_osm_density.py": "692c2c4ace2e275f452033ab1ac7290d8bd6691490c771ac2583725f5829c562",
+    "src\\terrain\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src\\evaluate\\b10_results_table.py": "c787be74500d483c20c95221e2c0bf0a8159753e82bf21f616d9c456aff353b6",
+    "src\\evaluate\\b8_objective_fit.py": "ef424e1ffadc9933e85531f2050bf9083e03257e8f276c43ace44f9b6492247d",
+    "src\\evaluate\\b9_sensitivity.py": "b4281f81ea6654a82fd59c5999dd457733ebafd94abcf807bc48cbd28ccb6b47",
+    "src\\evaluate\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "src\\common\\io.py": "c8b68b700f51038b93bd4ff99c0a1ce75513885965f548fb35d07659a5b64f31",
+    "src\\common\\__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source_file": "official_bhu_export.csv",
+  "sha256": "555674f708b5617b490632d4877c826f9bf2209c01f98fbda5bdd9cd85fd9829",
+  "rows": 120,
+  "counts": {
+    "Kasur": 81,
+    "Lahore": 39
+  },
+  "complete_current_inventory": false,
+  "notes": "Source entries only; duplicate groups retained for review; no completeness or current operation claim."
+}

@@ -14,7 +14,7 @@ Two people, fourteen days, no budget.
 Punjab's government runs small clinics called basic health units. Someone
 decided where to put them. We check that work in three steps:
 
-1. **What exists.** Share of the corridor's population within 30 minutes'
+1. **What exists.** Share of the corridor's population within 20 minutes'
    drive of a clinic today.
 2. **What was possible.** Place the *same number* of clinics anywhere sensible
    to reach the most people. The difference is the headline.
@@ -145,7 +145,7 @@ Data folders are gitignored. Everything in them must be rebuildable from
 
 Six sentences you can say out loud on day 14 without checking anything:
 
-- Current clinics reach **__%** of the corridor's population within 30 minutes.
+- Current clinics reach **__%** of the corridor's population within 20 minutes.
 - The best arrangement of the same number reaches **__%**.
 - That gap is **__×** wider in Raiwind and rural Kasur than in Model Town.
 - Of three goals tested, real placement most resembles **__**.
