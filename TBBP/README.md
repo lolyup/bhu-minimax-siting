@@ -1,6 +1,34 @@
 # The Raiwind Transect
 
-## Current research release
+## Current release: BHU expansion under travel uncertainty (version 2)
+
+**Where should the next BHUs go?** Keep all 145 recorded clinics fixed and
+compare additions of 1, 3 or 5 across 15/20/30-minute targets and road-speed
+multipliers of 0.75/1/1.25. This is a completed **exploratory computational
+case study**, not a field-validated investment recommendation.
+
+Read the [version-2 report](expansion/REPORT.md), open the self-contained
+[research page](expansion/index.html), and follow the
+[review checklist](expansion/REVIEW_CHECKLIST.md).
+The [verification record](expansion/verification.json) documents 675 score
+checks and a fresh-directory analytical replay. Source code is in
+`src/expansion`; tests cover directional segment attachment and exact/robust
+optimisation. The older relocation study below is preserved as history.
+
+After installing the requirements and preparing the original inputs, run:
+
+```bash
+python -m src.expansion.run --replay
+python -m pytest -q
+```
+
+Add `--route` to rebuild segment-split routing from `processed/roads.graphml`.
+Without it, the saved routing matrix is reused and point identifiers and
+coordinates are checked; this does not refresh the road snapshot.
+The speed-robust comparison distinguishes genuine trade-offs from arbitrary
+choices between equally optimal sites. It does not claim a new algorithm.
+
+## Historical version 1: relocation study
 
 The full automated A/B workflow is implemented. Results are **exploratory**, not
 field-validated: read [results](reports/RESULTS.md), the

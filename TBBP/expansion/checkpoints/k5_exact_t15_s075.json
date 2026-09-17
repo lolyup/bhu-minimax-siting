@@ -1,0 +1,17 @@
+{
+  "signature": "b18311aeda3212113240bf56adeaa7e54ef9b0338c862ad0ac7ee003cd253392",
+  "result": {
+    "selected": [
+      176,
+      335,
+      892,
+      1106,
+      1398
+    ],
+    "objective": 1191245.894832611,
+    "upper_bound": 1191245.894832611,
+    "relative_bound_gap": 0.0,
+    "status": "OPTIMAL",
+    "runtime_s": 0.8915283999995154
+  }
+}

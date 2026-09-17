@@ -1,0 +1,20 @@
+{
+  "signature": "b18311aeda3212113240bf56adeaa7e54ef9b0338c862ad0ac7ee003cd253392",
+  "result": {
+    "selected": [
+      6,
+      784,
+      946
+    ],
+    "maximum_regret": 10891.435593605042,
+    "lower_bound": 10891.435593605038,
+    "status": "OPTIMAL",
+    "regret_bound_gap": 3.637978807091713e-12,
+    "regrets": [
+      7397.905180931091,
+      8191.990814208984,
+      10891.435593605042
+    ],
+    "runtime_s": 1.752624000000651
+  }
+}

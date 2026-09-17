@@ -1,0 +1,22 @@
+{
+  "original_nodes": 176621,
+  "augmented_nodes": 183140,
+  "physical_segment_groups": 241011,
+  "self_loop_edges_excluded_from_attachment": 231,
+  "rejected_attachments": 197,
+  "nearest_segment_tie_points": 9,
+  "version": "segment-split-v2.0",
+  "max_snap_m": 1000,
+  "connector_kph": 5,
+  "road_sha256": "1bcff0f34aea3e7f0adce29b3d8d2b52d8b8c3ec98f2f717d0c0b37c3aa13746",
+  "rejected_demand": 185,
+  "rejected_sites": 12,
+  "assumptions": [
+    "Closest non-self-loop physical road segment; exact-distance ties resolved by stable group order.",
+    "Parallel/reverse roads with identical geometry and endpoint IDs split together; direction and cost preserved.",
+    "Partial road costs proportional to projected geometric length within each original edge.",
+    "Off-network connector is an unverified straight line at 5 km/h; barrier/entrance legality NOT established.",
+    "Single nearest physical segment only; alternatives within nearby parallel streets not assumed interchangeable.",
+    "Country clipping, uncalibrated speeds and unverified facility coordinates inherited from v1."
+  ]
+}

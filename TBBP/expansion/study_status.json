@@ -1,0 +1,10 @@
+{
+  "signature": "b18311aeda3212113240bf56adeaa7e54ef9b0338c862ad0ac7ee003cd253392",
+  "scenario_solves": 27,
+  "plans": 75,
+  "cross_evaluations": 675,
+  "all_scenario_optima_certified": true,
+  "all_robust_optima_certified": true,
+  "routing_version": "segment-split-v2.0",
+  "validation": "exploratory_not_field_validated"
+}

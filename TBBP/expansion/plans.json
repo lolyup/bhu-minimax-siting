@@ -1,0 +1,1787 @@
+{
+  "signature": "b18311aeda3212113240bf56adeaa7e54ef9b0338c862ad0ac7ee003cd253392",
+  "plans": {
+    "k1_exact_t15_s075": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t15_s075",
+      "local_selected": [
+        1079
+      ],
+      "site_ids": [
+        1230
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.48872519999895303
+    },
+    "k1_greedy_t15_s075": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t15_s075",
+      "local_selected": [
+        1079
+      ],
+      "site_ids": [
+        1230
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.021059599999716738
+    },
+    "k1_exact_t20_s075": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t20_s075",
+      "local_selected": [
+        946
+      ],
+      "site_ids": [
+        1097
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.06166790000133915
+    },
+    "k1_greedy_t20_s075": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t20_s075",
+      "local_selected": [
+        946
+      ],
+      "site_ids": [
+        1097
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.020443900000827853
+    },
+    "k1_exact_t30_s075": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t30_s075",
+      "local_selected": [
+        784
+      ],
+      "site_ids": [
+        935
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.02924229999916861
+    },
+    "k1_greedy_t30_s075": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t30_s075",
+      "local_selected": [
+        784
+      ],
+      "site_ids": [
+        935
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.020964100000128383
+    },
+    "k1_exact_t15_s100": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t15_s100",
+      "local_selected": [
+        975
+      ],
+      "site_ids": [
+        1126
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.10050740000042424
+    },
+    "k1_greedy_t15_s100": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t15_s100",
+      "local_selected": [
+        975
+      ],
+      "site_ids": [
+        1126
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.02277689999937138
+    },
+    "k1_exact_t20_s100": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t20_s100",
+      "local_selected": [
+        784
+      ],
+      "site_ids": [
+        935
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.03184329999930924
+    },
+    "k1_greedy_t20_s100": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t20_s100",
+      "local_selected": [
+        784
+      ],
+      "site_ids": [
+        935
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.020632899999327492
+    },
+    "k1_exact_t30_s100": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t30_s100",
+      "local_selected": [
+        1475
+      ],
+      "site_ids": [
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.020869699999821023
+    },
+    "k1_greedy_t30_s100": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t30_s100",
+      "local_selected": [
+        1475
+      ],
+      "site_ids": [
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.02367720000074769
+    },
+    "k1_exact_t15_s125": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t15_s125",
+      "local_selected": [
+        259
+      ],
+      "site_ids": [
+        407
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.0336594000000332
+    },
+    "k1_greedy_t15_s125": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t15_s125",
+      "local_selected": [
+        259
+      ],
+      "site_ids": [
+        407
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.02085570000053849
+    },
+    "k1_exact_t20_s125": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t20_s125",
+      "local_selected": [
+        784
+      ],
+      "site_ids": [
+        935
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.02506069999981264
+    },
+    "k1_greedy_t20_s125": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t20_s125",
+      "local_selected": [
+        784
+      ],
+      "site_ids": [
+        935
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.019995299999209237
+    },
+    "k1_exact_t30_s125": {
+      "budget": 1,
+      "method": "exact",
+      "design_scenario": "t30_s125",
+      "local_selected": [
+        1475
+      ],
+      "site_ids": [
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.020927399998981855
+    },
+    "k1_greedy_t30_s125": {
+      "budget": 1,
+      "method": "greedy",
+      "design_scenario": "t30_s125",
+      "local_selected": [
+        1475
+      ],
+      "site_ids": [
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.02040330000090762
+    },
+    "k1_robust_speed_t15": {
+      "budget": 1,
+      "method": "robust",
+      "design_scenario": "speed_t15",
+      "local_selected": [
+        1079
+      ],
+      "site_ids": [
+        1230
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 1.3304327000005287,
+      "certificate": {
+        "selected": [
+          1079
+        ],
+        "maximum_regret": 7358.055066585541,
+        "lower_bound": 7358.055066585541,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          0.0,
+          0.0,
+          7358.055066585541
+        ],
+        "runtime_s": 1.3304327000005287
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t15_s100",
+        "t15_s125"
+      ]
+    },
+    "k1_tiebreak_speed_t15": {
+      "budget": 1,
+      "method": "tiebreak",
+      "design_scenario": "speed_t15",
+      "local_selected": [
+        1079
+      ],
+      "site_ids": [
+        1230
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 1.4230007000005571,
+      "certificate": {
+        "selected": [
+          1079
+        ],
+        "maximum_regret": 7358.055066585541,
+        "lower_bound": 7358.055066585541,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          0.0,
+          0.0,
+          7358.055066585541
+        ],
+        "runtime_s": 1.4230007000005571
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t15_s100",
+        "t15_s125"
+      ],
+      "nominal_optimality_constraint": "t15_s100"
+    },
+    "k1_robust_speed_t20": {
+      "budget": 1,
+      "method": "robust",
+      "design_scenario": "speed_t20",
+      "local_selected": [
+        946
+      ],
+      "site_ids": [
+        1097
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.17642459999842686,
+      "certificate": {
+        "selected": [
+          946
+        ],
+        "maximum_regret": 7571.899645328522,
+        "lower_bound": 7571.899645328522,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          0.0,
+          7571.899645328522,
+          7190.089500904083
+        ],
+        "runtime_s": 0.17642459999842686
+      },
+      "robust_scenarios": [
+        "t20_s075",
+        "t20_s100",
+        "t20_s125"
+      ]
+    },
+    "k1_tiebreak_speed_t20": {
+      "budget": 1,
+      "method": "tiebreak",
+      "design_scenario": "speed_t20",
+      "local_selected": [
+        784
+      ],
+      "site_ids": [
+        935
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.19043890000102692,
+      "certificate": {
+        "selected": [
+          784
+        ],
+        "maximum_regret": 30478.532807826996,
+        "lower_bound": 30478.532807826996,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          30478.532807826996,
+          0.0,
+          0.0
+        ],
+        "runtime_s": 0.19043890000102692
+      },
+      "robust_scenarios": [
+        "t20_s075",
+        "t20_s100",
+        "t20_s125"
+      ],
+      "nominal_optimality_constraint": "t20_s100"
+    },
+    "k1_robust_speed_t30": {
+      "budget": 1,
+      "method": "robust",
+      "design_scenario": "speed_t30",
+      "local_selected": [
+        1475
+      ],
+      "site_ids": [
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.0483552999994572,
+      "certificate": {
+        "selected": [
+          1475
+        ],
+        "maximum_regret": 450.9398193359375,
+        "lower_bound": 450.9398193359375,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          450.9398193359375,
+          0.0,
+          0.0
+        ],
+        "runtime_s": 0.0483552999994572
+      },
+      "robust_scenarios": [
+        "t30_s075",
+        "t30_s100",
+        "t30_s125"
+      ]
+    },
+    "k1_tiebreak_speed_t30": {
+      "budget": 1,
+      "method": "tiebreak",
+      "design_scenario": "speed_t30",
+      "local_selected": [
+        1475
+      ],
+      "site_ids": [
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.04718880000109493,
+      "certificate": {
+        "selected": [
+          1475
+        ],
+        "maximum_regret": 450.9398193359375,
+        "lower_bound": 450.9398193359375,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          450.9398193359375,
+          0.0,
+          0.0
+        ],
+        "runtime_s": 0.04718880000109493
+      },
+      "robust_scenarios": [
+        "t30_s075",
+        "t30_s100",
+        "t30_s125"
+      ],
+      "nominal_optimality_constraint": "t30_s100"
+    },
+    "k1_robust_joint_stress": {
+      "budget": 1,
+      "method": "robust",
+      "design_scenario": "joint_stress",
+      "local_selected": [
+        1079
+      ],
+      "site_ids": [
+        1230
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 1.8185429999994085,
+      "certificate": {
+        "selected": [
+          1079
+        ],
+        "maximum_regret": 7614.289154052734,
+        "lower_bound": 7614.078686970672,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.21046708206267795,
+        "regrets": [
+          0.0,
+          0.0,
+          7614.289154052734,
+          0.0,
+          7571.899645328522,
+          7163.349334716797,
+          7358.055066585541,
+          7190.089500904083,
+          7163.349334716797
+        ],
+        "runtime_s": 1.8185429999994085
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t20_s075",
+        "t30_s075",
+        "t15_s100",
+        "t20_s100",
+        "t30_s100",
+        "t15_s125",
+        "t20_s125",
+        "t30_s125"
+      ]
+    },
+    "k3_exact_t15_s075": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t15_s075",
+      "local_selected": [
+        176,
+        335,
+        1079
+      ],
+      "site_ids": [
+        324,
+        484,
+        1230
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 1.0668139000008523
+    },
+    "k3_greedy_t15_s075": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t15_s075",
+      "local_selected": [
+        176,
+        335,
+        1079
+      ],
+      "site_ids": [
+        324,
+        484,
+        1230
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.0686268999997992
+    },
+    "k3_exact_t20_s075": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t20_s075",
+      "local_selected": [
+        6,
+        264,
+        946
+      ],
+      "site_ids": [
+        151,
+        413,
+        1097
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.2870803999994678
+    },
+    "k3_greedy_t20_s075": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t20_s075",
+      "local_selected": [
+        6,
+        264,
+        946
+      ],
+      "site_ids": [
+        151,
+        413,
+        1097
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.06307999999989988
+    },
+    "k3_exact_t30_s075": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t30_s075",
+      "local_selected": [
+        213,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.2006965999989916
+    },
+    "k3_greedy_t30_s075": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t30_s075",
+      "local_selected": [
+        213,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        935,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.06367829999908281
+    },
+    "k3_exact_t15_s100": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t15_s100",
+      "local_selected": [
+        176,
+        259,
+        975
+      ],
+      "site_ids": [
+        324,
+        407,
+        1126
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.3455584000003
+    },
+    "k3_greedy_t15_s100": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t15_s100",
+      "local_selected": [
+        176,
+        259,
+        975
+      ],
+      "site_ids": [
+        324,
+        407,
+        1126
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.0655771999990975
+    },
+    "k3_exact_t20_s100": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t20_s100",
+      "local_selected": [
+        213,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.20686790000036126
+    },
+    "k3_greedy_t20_s100": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t20_s100",
+      "local_selected": [
+        213,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        935,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.06071749999864551
+    },
+    "k3_exact_t30_s100": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t30_s100",
+      "local_selected": [
+        213,
+        614,
+        1475
+      ],
+      "site_ids": [
+        361,
+        763,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.020848000000114553
+    },
+    "k3_greedy_t30_s100": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t30_s100",
+      "local_selected": [
+        213,
+        614,
+        1475
+      ],
+      "site_ids": [
+        361,
+        763,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.06077270000059798
+    },
+    "k3_exact_t15_s125": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t15_s125",
+      "local_selected": [
+        6,
+        259,
+        1477
+      ],
+      "site_ids": [
+        151,
+        407,
+        1632
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.2009835999997449
+    },
+    "k3_greedy_t15_s125": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t15_s125",
+      "local_selected": [
+        6,
+        259,
+        1477
+      ],
+      "site_ids": [
+        151,
+        407,
+        1632
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.06050649999997404
+    },
+    "k3_exact_t20_s125": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t20_s125",
+      "local_selected": [
+        213,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.17978240000047663
+    },
+    "k3_greedy_t20_s125": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t20_s125",
+      "local_selected": [
+        213,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        935,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.06026239999846439
+    },
+    "k3_exact_t30_s125": {
+      "budget": 3,
+      "method": "exact",
+      "design_scenario": "t30_s125",
+      "local_selected": [
+        213,
+        614,
+        1475
+      ],
+      "site_ids": [
+        361,
+        763,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.020826100000704173
+    },
+    "k3_greedy_t30_s125": {
+      "budget": 3,
+      "method": "greedy",
+      "design_scenario": "t30_s125",
+      "local_selected": [
+        213,
+        614,
+        1475
+      ],
+      "site_ids": [
+        361,
+        763,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.06065100000159873
+    },
+    "k3_robust_speed_t15": {
+      "budget": 3,
+      "method": "robust",
+      "design_scenario": "speed_t15",
+      "local_selected": [
+        176,
+        259,
+        1079
+      ],
+      "site_ids": [
+        324,
+        407,
+        1230
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 2.308067199999641,
+      "certificate": {
+        "selected": [
+          176,
+          259,
+          1079
+        ],
+        "maximum_regret": 10983.825241088867,
+        "lower_bound": 10983.825241088867,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          10983.825241088867,
+          0.0,
+          10805.09550189972
+        ],
+        "runtime_s": 2.308067199999641
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t15_s100",
+        "t15_s125"
+      ]
+    },
+    "k3_tiebreak_speed_t15": {
+      "budget": 3,
+      "method": "tiebreak",
+      "design_scenario": "speed_t15",
+      "local_selected": [
+        176,
+        259,
+        1079
+      ],
+      "site_ids": [
+        324,
+        407,
+        1230
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 2.120555699999386,
+      "certificate": {
+        "selected": [
+          176,
+          259,
+          1079
+        ],
+        "maximum_regret": 10983.825241088867,
+        "lower_bound": 10983.824944261576,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.00029682729109481443,
+        "regrets": [
+          10983.825241088867,
+          0.0,
+          10805.09550189972
+        ],
+        "runtime_s": 2.120555699999386
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t15_s100",
+        "t15_s125"
+      ],
+      "nominal_optimality_constraint": "t15_s100"
+    },
+    "k3_robust_speed_t20": {
+      "budget": 3,
+      "method": "robust",
+      "design_scenario": "speed_t20",
+      "local_selected": [
+        6,
+        784,
+        946
+      ],
+      "site_ids": [
+        151,
+        935,
+        1097
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 1.752624000000651,
+      "certificate": {
+        "selected": [
+          6,
+          784,
+          946
+        ],
+        "maximum_regret": 10891.435593605042,
+        "lower_bound": 10891.435593605038,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 3.637978807091713e-12,
+        "regrets": [
+          7397.905180931091,
+          8191.990814208984,
+          10891.435593605042
+        ],
+        "runtime_s": 1.752624000000651
+      },
+      "robust_scenarios": [
+        "t20_s075",
+        "t20_s100",
+        "t20_s125"
+      ]
+    },
+    "k3_tiebreak_speed_t20": {
+      "budget": 3,
+      "method": "tiebreak",
+      "design_scenario": "speed_t20",
+      "local_selected": [
+        213,
+        784,
+        1479
+      ],
+      "site_ids": [
+        361,
+        935,
+        1634
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.7171405000008235,
+      "certificate": {
+        "selected": [
+          213,
+          784,
+          1479
+        ],
+        "maximum_regret": 42041.7721118927,
+        "lower_bound": 42041.77204262712,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 6.926558125996962e-05,
+        "regrets": [
+          42041.7721118927,
+          0.0,
+          0.0
+        ],
+        "runtime_s": 0.7171405000008235
+      },
+      "robust_scenarios": [
+        "t20_s075",
+        "t20_s100",
+        "t20_s125"
+      ],
+      "nominal_optimality_constraint": "t20_s100"
+    },
+    "k3_robust_speed_t30": {
+      "budget": 3,
+      "method": "robust",
+      "design_scenario": "speed_t30",
+      "local_selected": [
+        213,
+        614,
+        1475
+      ],
+      "site_ids": [
+        361,
+        763,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.04516210000110732,
+      "certificate": {
+        "selected": [
+          213,
+          614,
+          1475
+        ],
+        "maximum_regret": 3544.1353454589844,
+        "lower_bound": 3544.1353454589844,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          3544.1353454589844,
+          0.0,
+          0.0
+        ],
+        "runtime_s": 0.04516210000110732
+      },
+      "robust_scenarios": [
+        "t30_s075",
+        "t30_s100",
+        "t30_s125"
+      ]
+    },
+    "k3_tiebreak_speed_t30": {
+      "budget": 3,
+      "method": "tiebreak",
+      "design_scenario": "speed_t30",
+      "local_selected": [
+        213,
+        614,
+        1475
+      ],
+      "site_ids": [
+        361,
+        763,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.04810489999908896,
+      "certificate": {
+        "selected": [
+          213,
+          614,
+          1475
+        ],
+        "maximum_regret": 3544.1353454589844,
+        "lower_bound": 3544.1353454589844,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          3544.1353454589844,
+          0.0,
+          0.0
+        ],
+        "runtime_s": 0.04810489999908896
+      },
+      "robust_scenarios": [
+        "t30_s075",
+        "t30_s100",
+        "t30_s125"
+      ],
+      "nominal_optimality_constraint": "t30_s100"
+    },
+    "k3_robust_joint_stress": {
+      "budget": 3,
+      "method": "robust",
+      "design_scenario": "joint_stress",
+      "local_selected": [
+        176,
+        335,
+        1079
+      ],
+      "site_ids": [
+        324,
+        484,
+        1230
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 1.8288193000007595,
+      "certificate": {
+        "selected": [
+          176,
+          335,
+          1079
+        ],
+        "maximum_regret": 19308.97296142578,
+        "lower_bound": 19307.85845967939,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 1.1145017463895783,
+        "regrets": [
+          0.0,
+          7840.394806861877,
+          19308.97296142578,
+          528.4066772460938,
+          17215.778456687927,
+          15764.837615966797,
+          11213.034039497375,
+          18092.06440782547,
+          15764.837615966797
+        ],
+        "runtime_s": 1.8288193000007595
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t20_s075",
+        "t30_s075",
+        "t15_s100",
+        "t20_s100",
+        "t30_s100",
+        "t15_s125",
+        "t20_s125",
+        "t30_s125"
+      ]
+    },
+    "k5_exact_t15_s075": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t15_s075",
+      "local_selected": [
+        176,
+        335,
+        892,
+        1106,
+        1398
+      ],
+      "site_ids": [
+        324,
+        484,
+        1043,
+        1257,
+        1553
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.8915283999995154
+    },
+    "k5_greedy_t15_s075": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t15_s075",
+      "local_selected": [
+        176,
+        335,
+        1079,
+        1384,
+        1471
+      ],
+      "site_ids": [
+        324,
+        484,
+        1230,
+        1539,
+        1626
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.1005328000010195
+    },
+    "k5_exact_t20_s075": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t20_s075",
+      "local_selected": [
+        6,
+        264,
+        946,
+        1465,
+        1477
+      ],
+      "site_ids": [
+        151,
+        413,
+        1097,
+        1620,
+        1632
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.2560025000002497
+    },
+    "k5_greedy_t20_s075": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t20_s075",
+      "local_selected": [
+        6,
+        264,
+        946,
+        1465,
+        1477
+      ],
+      "site_ids": [
+        151,
+        413,
+        1097,
+        1620,
+        1632
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.10034749999977066
+    },
+    "k5_exact_t30_s075": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t30_s075",
+      "local_selected": [
+        213,
+        254,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        402,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.01981800000066869
+    },
+    "k5_greedy_t30_s075": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t30_s075",
+      "local_selected": [
+        213,
+        254,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        402,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.10427729999901203
+    },
+    "k5_exact_t15_s100": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t15_s100",
+      "local_selected": [
+        6,
+        176,
+        259,
+        975,
+        1465
+      ],
+      "site_ids": [
+        151,
+        324,
+        407,
+        1126,
+        1620
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.29254539999965345
+    },
+    "k5_greedy_t15_s100": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t15_s100",
+      "local_selected": [
+        6,
+        176,
+        259,
+        975,
+        1465
+      ],
+      "site_ids": [
+        151,
+        324,
+        407,
+        1126,
+        1620
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.10143369999968854
+    },
+    "k5_exact_t20_s100": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t20_s100",
+      "local_selected": [
+        6,
+        213,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        151,
+        361,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.19191640000099142
+    },
+    "k5_greedy_t20_s100": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t20_s100",
+      "local_selected": [
+        6,
+        213,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        151,
+        361,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.10056489999988116
+    },
+    "k5_exact_t30_s100": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t30_s100",
+      "local_selected": [
+        0,
+        213,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        145,
+        361,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.01660989999982121
+    },
+    "k5_greedy_t30_s100": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t30_s100",
+      "local_selected": [
+        0,
+        213,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        145,
+        361,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.1006850999983726
+    },
+    "k5_exact_t15_s125": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t15_s125",
+      "local_selected": [
+        6,
+        213,
+        259,
+        784,
+        1477
+      ],
+      "site_ids": [
+        151,
+        361,
+        407,
+        935,
+        1632
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.1927173000003677
+    },
+    "k5_greedy_t15_s125": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t15_s125",
+      "local_selected": [
+        6,
+        213,
+        259,
+        784,
+        1477
+      ],
+      "site_ids": [
+        151,
+        361,
+        407,
+        935,
+        1632
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.10080530000050203
+    },
+    "k5_exact_t20_s125": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t20_s125",
+      "local_selected": [
+        213,
+        217,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        365,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.24455399999897054
+    },
+    "k5_greedy_t20_s125": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t20_s125",
+      "local_selected": [
+        213,
+        217,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        365,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.10126540000055684
+    },
+    "k5_exact_t30_s125": {
+      "budget": 5,
+      "method": "exact",
+      "design_scenario": "t30_s125",
+      "local_selected": [
+        0,
+        213,
+        571,
+        614,
+        1475
+      ],
+      "site_ids": [
+        145,
+        361,
+        720,
+        763,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.016830999999001506
+    },
+    "k5_greedy_t30_s125": {
+      "budget": 5,
+      "method": "greedy",
+      "design_scenario": "t30_s125",
+      "local_selected": [
+        0,
+        213,
+        571,
+        614,
+        1475
+      ],
+      "site_ids": [
+        145,
+        361,
+        720,
+        763,
+        1630
+      ],
+      "solver_status": "GREEDY",
+      "runtime_s": 0.1003075999997236
+    },
+    "k5_robust_speed_t15": {
+      "budget": 5,
+      "method": "robust",
+      "design_scenario": "speed_t15",
+      "local_selected": [
+        176,
+        305,
+        1079,
+        1407,
+        1477
+      ],
+      "site_ids": [
+        324,
+        454,
+        1230,
+        1562,
+        1632
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 4.910983699999633,
+      "certificate": {
+        "selected": [
+          176,
+          305,
+          1079,
+          1407,
+          1477
+        ],
+        "maximum_regret": 14018.41533279419,
+        "lower_bound": 14018.41533279419,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          13414.678606033325,
+          14018.41533279419,
+          13049.651753902435
+        ],
+        "runtime_s": 4.910983699999633
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t15_s100",
+        "t15_s125"
+      ]
+    },
+    "k5_tiebreak_speed_t15": {
+      "budget": 5,
+      "method": "tiebreak",
+      "design_scenario": "speed_t15",
+      "local_selected": [
+        6,
+        176,
+        259,
+        1079,
+        1465
+      ],
+      "site_ids": [
+        151,
+        324,
+        407,
+        1230,
+        1620
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 1.984938300000067,
+      "certificate": {
+        "selected": [
+          6,
+          176,
+          259,
+          1079,
+          1465
+        ],
+        "maximum_regret": 31025.084469795227,
+        "lower_bound": 31025.084172969124,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0002968261032947339,
+        "regrets": [
+          31025.084469795227,
+          0.0,
+          12727.05624628067
+        ],
+        "runtime_s": 1.984938300000067
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t15_s100",
+        "t15_s125"
+      ],
+      "nominal_optimality_constraint": "t15_s100"
+    },
+    "k5_robust_speed_t20": {
+      "budget": 5,
+      "method": "robust",
+      "design_scenario": "speed_t20",
+      "local_selected": [
+        6,
+        217,
+        784,
+        1002,
+        1477
+      ],
+      "site_ids": [
+        151,
+        365,
+        935,
+        1153,
+        1632
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 2.8505047999988165,
+      "certificate": {
+        "selected": [
+          6,
+          217,
+          784,
+          1002,
+          1477
+        ],
+        "maximum_regret": 8217.138412952423,
+        "lower_bound": 8217.138412952421,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 1.8189894035458565e-12,
+        "regrets": [
+          2815.5887837409973,
+          8217.138412952423,
+          7798.240067481995
+        ],
+        "runtime_s": 2.8505047999988165
+      },
+      "robust_scenarios": [
+        "t20_s075",
+        "t20_s100",
+        "t20_s125"
+      ]
+    },
+    "k5_tiebreak_speed_t20": {
+      "budget": 5,
+      "method": "tiebreak",
+      "design_scenario": "speed_t20",
+      "local_selected": [
+        6,
+        213,
+        614,
+        784,
+        1477
+      ],
+      "site_ids": [
+        151,
+        361,
+        763,
+        935,
+        1632
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.6860383000002912,
+      "certificate": {
+        "selected": [
+          6,
+          213,
+          614,
+          784,
+          1477
+        ],
+        "maximum_regret": 38929.53002738953,
+        "lower_bound": 38929.529921315894,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.00010607363219605759,
+        "regrets": [
+          38929.53002738953,
+          0.0,
+          875.7982110977173
+        ],
+        "runtime_s": 0.6860383000002912
+      },
+      "robust_scenarios": [
+        "t20_s075",
+        "t20_s100",
+        "t20_s125"
+      ],
+      "nominal_optimality_constraint": "t20_s100"
+    },
+    "k5_robust_speed_t30": {
+      "budget": 5,
+      "method": "robust",
+      "design_scenario": "speed_t30",
+      "local_selected": [
+        213,
+        254,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        402,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.042900700000245706,
+      "certificate": {
+        "selected": [
+          213,
+          254,
+          614,
+          784,
+          1475
+        ],
+        "maximum_regret": 0.0,
+        "lower_bound": 0.0,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "runtime_s": 0.042900700000245706
+      },
+      "robust_scenarios": [
+        "t30_s075",
+        "t30_s100",
+        "t30_s125"
+      ]
+    },
+    "k5_tiebreak_speed_t30": {
+      "budget": 5,
+      "method": "tiebreak",
+      "design_scenario": "speed_t30",
+      "local_selected": [
+        213,
+        254,
+        614,
+        784,
+        1475
+      ],
+      "site_ids": [
+        361,
+        402,
+        763,
+        935,
+        1630
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 0.04293330000109563,
+      "certificate": {
+        "selected": [
+          213,
+          254,
+          614,
+          784,
+          1475
+        ],
+        "maximum_regret": 0.0,
+        "lower_bound": 0.0,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 0.0,
+        "regrets": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "runtime_s": 0.04293330000109563
+      },
+      "robust_scenarios": [
+        "t30_s075",
+        "t30_s100",
+        "t30_s125"
+      ],
+      "nominal_optimality_constraint": "t30_s100"
+    },
+    "k5_robust_joint_stress": {
+      "budget": 5,
+      "method": "robust",
+      "design_scenario": "joint_stress",
+      "local_selected": [
+        176,
+        335,
+        1079,
+        1398,
+        1477
+      ],
+      "site_ids": [
+        324,
+        484,
+        1230,
+        1553,
+        1632
+      ],
+      "solver_status": "OPTIMAL",
+      "runtime_s": 7.249776599999677,
+      "certificate": {
+        "selected": [
+          176,
+          335,
+          1079,
+          1398,
+          1477
+        ],
+        "maximum_regret": 17796.70004272461,
+        "lower_bound": 17796.700042724602,
+        "status": "OPTIMAL",
+        "regret_bound_gap": 7.275957614183426e-12,
+        "regrets": [
+          8420.126983642578,
+          12298.067413330078,
+          17796.70004272461,
+          15745.979947090149,
+          17625.275923728943,
+          11256.906299591064,
+          13207.637982845306,
+          16677.915306568146,
+          8814.365524291992
+        ],
+        "runtime_s": 7.249776599999677
+      },
+      "robust_scenarios": [
+        "t15_s075",
+        "t20_s075",
+        "t30_s075",
+        "t15_s100",
+        "t20_s100",
+        "t30_s100",
+        "t15_s125",
+        "t20_s125",
+        "t30_s125"
+      ]
+    }
+  }
+}

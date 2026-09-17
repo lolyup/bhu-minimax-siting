@@ -1,0 +1,12 @@
+{
+  "v2_actual_covered_population": 7496549.776623249,
+  "v2_actual_coverage": 0.9834491865303678,
+  "v2_unreachable_actual_population": 88911.67532920837,
+  "v2_rejected_demand_cells": 185,
+  "v2_rejected_demand_population": 52641.43532085419,
+  "note": "Model version comparison, NOT a real-world improvement. Neither inventory nor connector routes are field validated.",
+  "v1_actual_covered_population": 7357408.612557411,
+  "v1_actual_coverage": 0.9651956874286686,
+  "changed_from_uncovered_to_covered": 139262.3333697319,
+  "changed_from_covered_to_uncovered": 121.16930389404297
+}
