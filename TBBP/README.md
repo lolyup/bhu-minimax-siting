@@ -1,5 +1,39 @@
 # The Raiwind Transect
 
+## Current research release
+
+The full automated A/B workflow is implemented. Results are **exploratory**, not
+field-validated: read [results](reports/RESULTS.md), the
+[human review checklist](reports/REVIEW_CHECKLIST.md), and the offline
+[research page](person_a/site/index.html). Historical task notes below describe
+the original division of work; they are not current completion evidence.
+
+The scope is BHUs in five tehsils, not all public facilities across Lahore.
+The baseline is **20 minutes**, with **30 minutes** among the sensitivity cases.
+Similarity to an objective does not establish government intent.
+
+### Reproduce (Python 3.11)
+
+From the nested `TBBP` directory, install `requirements.txt` and
+`requirements-person-a.txt`. No API key or paid service is needed.
+
+```bash
+python -m src.facilities.a_official_download --include-neighbours
+python -m src.facilities.a_osm_download --bbox 30.65 73.5 31.8 74.85
+python -m src.facilities.a2_geocode
+python -m src.facilities.a3_crosscheck --reference raw/person_a/osm_healthcare.json
+python -m src.run_study --download --exploratory --matrices --replay
+python -m pytest -q
+```
+
+The downloader caches public files; road downloads can take time under OSM rate
+limits. Independent places evidence and real journey observations are separate
+human inputs. If no OSM geocoding cache exists, use
+`python -m src.facilities.a_osm_download --bbox 30.65 73.5 31.8 74.85` before A2/A3.
+After completing reviews, replace `--exploratory` with `--reviews <file>`.
+Large raw rasters and road graphs stay out of Git; source manifests and downloader
+code identify them. See `reports/IMPLEMENTATION.md` for methodological corrections.
+
 Measuring how well Punjab's basic health units cover the people who live along
 a corridor running from Lahore's dense core, through Raiwind on the city's
 edge, and out into rural Kasur — and working out what that placement was
@@ -45,7 +79,7 @@ git clone <this repo>
 cd <this repo>
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env      # add your Google Maps key
+# No Google Maps key is needed for the implemented workflow.
 ```
 
 Run everything as a module from the repo root, so imports resolve:

@@ -33,6 +33,8 @@ def main() -> None:
     )
 
     clipped = gpd.clip(points, area)
+    country=gpd.read_file(C.RAW/'pak_admin0.geojson').to_crs(C.CRS_LATLON)
+    clipped=gpd.clip(clipped,country)
 
     out_path = C.INTERIM / "rwi.gpkg"
     out_path.parent.mkdir(parents=True, exist_ok=True)

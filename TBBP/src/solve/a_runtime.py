@@ -60,6 +60,8 @@ def bools(series):
 
 def inputs(root):
     d=read_layer(root,'demand.gpkg','demand',['cell_id','pop','tehsil'])
+    # Raster-backed columns may be float32; aggregate with float64 consistently.
+    d['pop']=d['pop'].astype(np.float64)
     s=read_layer(root,'candidates.gpkg','candidates',['site_id','is_existing','fac_id'])
     f=read_layer(root,'facilities.gpkg','facilities',['fac_id','in_buffer','tehsil'])
     for frame,key in [(d,'cell_id'),(s,'site_id'),(f,'fac_id')]:

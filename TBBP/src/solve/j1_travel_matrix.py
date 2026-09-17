@@ -21,7 +21,8 @@ def main() -> None:
     #
     # This is where both halves meet and where a CRS mistake from either side
     # shows up as nonsense. Do it together.
-    raise NotImplementedError("J1 not written yet")
+    from src.solve.a_travel_matrix import main as implementation
+    implementation()
 
 
 if __name__ == "__main__":

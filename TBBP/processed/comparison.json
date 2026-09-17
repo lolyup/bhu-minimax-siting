@@ -1,0 +1,22 @@
+{
+  "actual_covered_pop": 7357408.612557411,
+  "greedy_covered_pop": 7451072.198963642,
+  "best_feasible_covered_pop": 7451072.198963642,
+  "optimal_upper_bound": 7451072.198963642,
+  "current_pct_of_achievable": 98.74295156582622,
+  "current_pct_of_achievable_interval": [
+    98.74295156582622,
+    98.74295156582622
+  ],
+  "greedy_approximation_gap_pct": 0.0,
+  "greedy_gap_pct_interval": [
+    0.0,
+    0.0
+  ],
+  "solver_status": "OPTIMAL",
+  "threshold_min": 20,
+  "total_population": 7622711.858729839,
+  "budget": 74,
+  "fixed_buffer_facilities": 71,
+  "problem_sha256": "59935b49f0dc5e0777cfeb6cc78adb836bd5ceb8a73318473da227e4af79d6c2"
+}

@@ -1,4 +1,4 @@
-"""Person A routing implementation for joint J1 review; J1/J2 stubs untouched.
+"""Shared J1 routing implementation, also available under Person A's entry point.
 
 Directed demand-to-facility shortest paths. Edges use seconds; output minutes.
 Snap connectors at 5 km/h are included. Long snaps are unreachable, never zero.
@@ -8,6 +8,8 @@ import numpy as np
 import networkx as nx
 import geopandas as gpd
 from scipy.spatial import cKDTree
+from scipy.sparse import csr_matrix
+from scipy.sparse.csgraph import dijkstra
 from src.solve.a_runtime import parser,read_layer,write_json,digest
 
 def route(graph,demand,sites,max_snap_m=1000,connector_kph=5,max_matrix_mb=512):
@@ -28,10 +30,20 @@ def route(graph,demand,sites,max_snap_m=1000,connector_kph=5,max_matrix_mb=512):
     dd,di=snap(demand); sd,si=snap(sites)
     matrix=np.full((len(demand),len(sites)),np.inf,dtype=np.float32)
     # Reverse graph: paths from each site equal original demand -> site times.
-    rev=graph.reverse(copy=False)
-    for target in np.unique(si[sd<=max_snap_m]):
-        distances=nx.single_source_dijkstra_path_length(rev,nodes[target],weight='travel_time')
-        base=np.array([distances.get(nodes[j],np.inf)/60 for j in di])
+    # Min over parallel directed edges (sparse constructors otherwise SUM them).
+    position={n:i for i,n in enumerate(nodes)}; weights={}
+    for u,v,data in graph.edges(data=True):
+        key=(position[v],position[u])
+        weights[key]=min(weights.get(key,np.inf),float(data['travel_time']))
+    rr=np.fromiter((p[0] for p in weights),dtype=np.int32)
+    cc=np.fromiter((p[1] for p in weights),dtype=np.int32)
+    cost=np.fromiter(weights.values(),dtype=float)
+    rev=csr_matrix((cost,(rr,cc)),shape=(len(nodes),len(nodes)))
+    targets=np.unique(si[sd<=max_snap_m])
+    for n,target in enumerate(targets):
+        if n%100==0: print(f'Routing target {n+1}/{len(targets)}',flush=True)
+        distances=dijkstra(rev,directed=True,indices=int(target))
+        base=distances[di]/60
         for col in np.flatnonzero((si==target)&(sd<=max_snap_m)):
             values=base+(dd+sd[col])/(connector_kph*1000/60)
             values[dd>max_snap_m]=np.inf; matrix[:,col]=values

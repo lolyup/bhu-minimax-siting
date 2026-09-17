@@ -8,6 +8,7 @@ def run(root,reviews=None,allow_unreviewed=False):
     path=root/'interim/bhu_matched.csv'
     if not path.exists(): path=root/'interim/bhu_geocoded.csv'
     f=pd.read_csv(path,keep_default_na=False)
+    source_count=len(f)
     for col in ['lat','lon']: f[col]=pd.to_numeric(f[col],errors='coerce')
     queue=f.sample(n=min(25,len(f)),random_state=42)[['fac_id','name','address','lat','lon']].copy()
     for col in ['decision','reviewer','reviewed_at','evidence_url','notes']: queue[col]=''
@@ -55,11 +56,18 @@ def run(root,reviews=None,allow_unreviewed=False):
     g=g[g.geometry.map(buffer.covers)].copy(); g['in_buffer']=~g.geometry.map(area.covers)
     # B1 actually writes plural "tehsils" (shared prose has a singular typo).
     tehsils=read_layer(root,'study_area.gpkg','tehsils',['tehsil','district'])
+    g['tehsil_match_count']=0
     for i,row in g.iterrows():
         hits=tehsils[tehsils.geometry.map(lambda p:p.covers(row.geometry))]
-        if len(hits)>1: raise ValueError('Facility on overlapping tehsil polygons needs review')
+        g.loc[i,'tehsil_match_count']=len(hits)
+        if len(hits)>1 and not allow_unreviewed: raise ValueError('Facility on overlapping tehsil polygons needs review')
         if len(hits): g.loc[i,['tehsil','district']]=hits.iloc[0][['tehsil','district']].to_list()
     g['validation_status']='exploratory' if allow_unreviewed else 'reviewed_sample'
+    write_json(root/'processed/facilities.meta.json',dict(source_records=source_count,included=len(g),
+        inside=int((~g.in_buffer).sum()),buffer=int(g.in_buffer.sum()),overlapping_tehsil_records=int((g.tehsil_match_count>1).sum()),
+        mode='exploratory' if allow_unreviewed else 'reviewed_sample',
+        tehsil_overlap_rule='First source polygon in same order as B5, exploratory only',
+        warning='Unresolved source coordinates are excluded; collocated records retained pending review; operation and buffer completeness unverified'))
     save_layer(g,root/'processed/facilities.gpkg','facilities'); return g
 
 def main():

@@ -1,5 +1,9 @@
 # Validation log
 
+**Not completed.** The tables below are a blank human-review template, not
+evidence of checks already performed. Current queues are in `interim/`.
+Computed results in `reports/RESULTS.md` are exploratory until these checks pass.
+
 ## Facility geocoding check (task A4)
 
 Sample of 25 drawn with seed 42, checked by eye against satellite imagery.

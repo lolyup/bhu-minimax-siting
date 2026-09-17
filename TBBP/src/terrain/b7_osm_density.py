@@ -8,9 +8,9 @@ Writes: processed/osm_density.csv, figures/b7_osm_density.png
 
 Run:    python -m src.terrain.b7_osm_density
 
-Road length per built-up km2, per tehsil. If a rural tehsil comes out
-drastically below Model Town, its roads are under-mapped and travel times
-there will be too long — you would report a mapping gap as an access gap.
+Road length per built-up km2, per tehsil. This is a screening indicator only:
+urban form and actual road provision also affect it. A low ratio does not
+establish missing roads; missing links can inflate time or disconnect trips.
 """
 
 import geopandas as gpd
@@ -19,6 +19,7 @@ import numpy as np
 import osmnx as ox
 import pandas as pd
 import rasterio
+from pyproj import Geod
 from rasterio.mask import mask
 
 from src import config as C
@@ -34,11 +35,19 @@ def _builtup_km2(tehsil_geom_latlon) -> float:
     with rasterio.open(BUILTUP_RASTER) as src:
         geom_native = gpd.GeoSeries([tehsil_geom_latlon], crs=C.CRS_LATLON).to_crs(src.crs)
         try:
-            out_image, _ = mask(src, geom_native.geometry, crop=True, filled=True, nodata=0)
+            out_image, transform = mask(src, geom_native.geometry, crop=True, filled=True, nodata=0)
         except ValueError:
             return 0.0  # tehsil doesn't overlap the raster at all
-    pixel_km2 = (BUILTUP_PIXEL_M ** 2) / 1e6
-    return float((out_image == 1).sum() * pixel_km2)
+        geographic=src.crs.is_geographic
+    if geographic:
+        geod=Geod(ellps='WGS84'); total=0.
+        for row,count in enumerate((out_image[0]==1).sum(axis=1)):
+            if count:
+                p=[transform*(x,y) for x,y in [(0,row),(1,row),(1,row+1),(0,row+1)]]
+                area,_=geod.polygon_area_perimeter([v[0] for v in p],[v[1] for v in p])
+                total+=abs(area)*int(count)
+        return total/1e6
+    return float((out_image==1).sum()*abs(transform.a*transform.e-transform.b*transform.d)/1e6)
 
 
 def main() -> None:
@@ -46,6 +55,8 @@ def main() -> None:
 
     G = ox.load_graphml(ROADS_GRAPH)
     edges = ox.graph_to_gdfs(G, nodes=False).to_crs(C.CRS_METRIC)
+    # Opposite directed edges often describe the same physical carriageway.
+    edges=edges.assign(_shape=edges.geometry.normalize().to_wkb()).drop_duplicates('_shape')
 
     rows = []
     for _, row in tehsils.iterrows():
@@ -75,7 +86,7 @@ def main() -> None:
     ax.bar(order["tehsil"], order["km_per_km2"], color="steelblue")
     ax.axhline(model_town_density, color="red", linestyle="--", linewidth=1, label="Model Town (baseline)")
     ax.set_ylabel("road km per built-up km2")
-    ax.set_title("B7 — road density by tehsil (lower = possibly under-mapped)")
+    ax.set_title("B7 — physical road density (screening indicator only)")
     ax.legend()
     plt.xticks(rotation=20, ha="right")
     fig.tight_layout()

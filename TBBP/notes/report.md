@@ -1,5 +1,8 @@
 # Public health facility coverage along the Lahore–Kasur transect
 
+This is the original outline. The generated research report now lives at
+[reports/RESULTS.md](../reports/RESULTS.md), with explicit provisional status.
+
 *Draft. Written days 13–14. Split by who did the work, then swap and edit.*
 
 ## 1. The question

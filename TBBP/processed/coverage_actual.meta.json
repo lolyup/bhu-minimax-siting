@@ -1,0 +1,6 @@
+{
+  "threshold_min": 20,
+  "budget": 74,
+  "fixed_buffer_facilities": 71,
+  "population_denominator": "retained demand cells"
+}

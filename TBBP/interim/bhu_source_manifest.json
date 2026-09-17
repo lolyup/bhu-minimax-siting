@@ -1,9 +1,12 @@
 {
-  "source_file": "official_bhu_export.csv",
-  "sha256": "555674f708b5617b490632d4877c826f9bf2209c01f98fbda5bdd9cd85fd9829",
-  "rows": 120,
+  "source_file": "official_buffer_districts_export.csv",
+  "sha256": "8940e51d1d1b9f628bc60bf0c8ab2872505622cccc207fd2cfc6ec0b6cb32fb3",
+  "rows": 349,
   "counts": {
+    "Okara": 101,
+    "Sheikhupura": 81,
     "Kasur": 81,
+    "Nankana Sahib": 47,
     "Lahore": 39
   },
   "complete_current_inventory": false,

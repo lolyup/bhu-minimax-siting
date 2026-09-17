@@ -1,0 +1,10 @@
+{
+  "source_records": 349,
+  "included": 145,
+  "inside": 74,
+  "buffer": 71,
+  "overlapping_tehsil_records": 3,
+  "mode": "exploratory",
+  "tehsil_overlap_rule": "First source polygon in same order as B5, exploratory only",
+  "warning": "Unresolved source coordinates are excluded; collocated records retained pending review; operation and buffer completeness unverified"
+}

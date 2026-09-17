@@ -1,0 +1,43 @@
+{
+  "endpoint": "https://pshealthpunjab.gov.pk/Home/BHUHospital/",
+  "districts": [
+    "Lahore",
+    "Kasur",
+    "Sheikhupura",
+    "Nankana Sahib",
+    "Okara"
+  ],
+  "rows": 349,
+  "snapshots": [
+    {
+      "district": "Lahore",
+      "retrieved_at": "2026-09-07T15:49:08.581017+00:00",
+      "rows": 39,
+      "sha256": "8606f7c685229ae3b1ab922ab5418b05d3fac87d4584ddda3bedab32ce7e4c4e"
+    },
+    {
+      "district": "Kasur",
+      "retrieved_at": "2026-09-07T15:49:08.912270+00:00",
+      "rows": 81,
+      "sha256": "558c4a3bbd86174cf78dbc426712416e41f46e75812e45b56dcb672120326954"
+    },
+    {
+      "district": "Sheikhupura",
+      "retrieved_at": "2026-09-17T14:12:54.759584+00:00",
+      "rows": 81,
+      "sha256": "12b0dbd3c6b637d5620bd98ac2d223bc1102bf9bbdde29c0d6d7756c95b857b8"
+    },
+    {
+      "district": "Nankana Sahib",
+      "retrieved_at": "2026-09-17T14:12:54.999660+00:00",
+      "rows": 47,
+      "sha256": "8f0fffeea98e63ba8b8684f3eb0acabe3144430f7cadf6af7695d7744e8a727e"
+    },
+    {
+      "district": "Okara",
+      "retrieved_at": "2026-09-17T14:12:56.705227+00:00",
+      "rows": 101,
+      "sha256": "4257ee8821fb5e358d0af2830a8b58b4bf53412d8e5f1ce7560b300679c46e0b"
+    }
+  ]
+}

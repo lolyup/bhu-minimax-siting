@@ -12,20 +12,21 @@ Method: warp pop.tif and builtup.tif onto a common C.GRID_M metric grid in
 one pass, using Resampling.sum for population (it's a count — summing
 100m pixels into one 500m cell is the correct way to combine it) and
 Resampling.average for the built-up mask (0/1 pixels -> the mean IS the
-built-up fraction). This is exact, since 500m divides evenly into both
-source resolutions once reprojected into metres, and avoids adding a
-zonal-stats dependency neither of us has used before.
+built-up fraction). Geographic source pixels do not divide exactly into
+the metric grid: resampling and centroid boundary inclusion introduce
+edge effects. Record the retained denominator; do not claim exact conservation.
 
 Wealth (rwi) is assigned by nearest RWI point (they're ~2.4km apart, far
 coarser than our 500m grid, so "nearest" is honestly what "attach wealth"
 means here — this cannot resolve differences between neighbouring cells).
-rwi_tercile splits cells into three equal-COUNT groups (not equal-population)
-by cell rwi — the simpler, standard definition of "poorest third of areas".
+rwi_tercile uses cell-count quantile cutpoints (not population-weighted).
+Equal RWI values remain together, so ties make group sizes unequal.
 """
 
 import geopandas as gpd
 import numpy as np
 import pandas as pd
+import json
 import rasterio
 from rasterio.enums import Resampling
 from rasterio.warp import calculate_default_transform, reproject
@@ -87,6 +88,9 @@ def main() -> None:
     # keep only cells that (a) have enough people and (b) sit inside the
     # actual study area (the grid rectangle is bigger than the polygon)
     area_union = area_metric.union_all()
+    inside=cells.within(area_union)
+    grid_inside_total=float(cells.loc[inside,'pop'].sum())
+    excluded_low_population=float(cells.loc[inside & (cells['pop']<C.MIN_POP_PER_CELL),'pop'].sum())
     cells = cells[cells["pop"] >= C.MIN_POP_PER_CELL]
     cells = cells[cells.within(area_union)].reset_index(drop=True)
 
@@ -96,7 +100,9 @@ def main() -> None:
     tree = cKDTree(np.c_[rwi.geometry.x, rwi.geometry.y])
     _, nearest_idx = tree.query(np.c_[cells.geometry.x, cells.geometry.y])
     cells["rwi"] = rwi["rwi"].values[nearest_idx]
-    cells["rwi_tercile"] = pd.qcut(cells["rwi"], 3, labels=[1, 2, 3]).astype(int)
+    # Keep equal wealth values together: ties may produce unequal-sized groups.
+    cuts = cells['rwi'].quantile([1/3,2/3]).to_numpy()
+    cells['rwi_tercile'] = np.searchsorted(cuts,cells['rwi'].to_numpy(),side='left') + 1
 
     # which tehsil each cell centre falls in
     cells_latlon = cells.to_crs(C.CRS_LATLON)
@@ -109,6 +115,7 @@ def main() -> None:
     # by-tehsil reporting, not the coverage math itself.
     joined = joined[~joined.index.duplicated(keep="first")]
     cells_latlon["tehsil"] = joined["tehsil"]
+    if cells_latlon.tehsil.isna().any(): raise ValueError('Demand cells lack tehsil membership')
 
     cells_latlon = cells_latlon.reset_index(drop=True)
     cells_latlon.insert(0, "cell_id", range(len(cells_latlon)))
@@ -121,6 +128,11 @@ def main() -> None:
 
     print(f"wrote {out_path}  ({len(cells_latlon)} cells, total pop = {cells_latlon['pop'].sum():,.0f})")
     print(cells_latlon["tehsil"].value_counts(dropna=False))
+    (C.PROCESSED/'demand.meta.json').write_text(json.dumps(dict(grid_m=C.GRID_M,
+        population_year=2020,builtup_year=2021,retained_population=float(cells_latlon['pop'].sum()),
+        centroid_inside_grid_population=grid_inside_total,excluded_low_population=excluded_low_population,
+        rwi_tercile_cutpoints=cuts.tolist(),method='GDAL sum resampling onto metric grid; centroid boundary assignment',
+        warning='Reprojection is not mathematically exact aggregation; boundary-cell inclusion uses centroids. Wealth ties remain together.'),indent=2),encoding='utf-8')
 
 
 if __name__ == "__main__":

@@ -33,10 +33,10 @@ def parse_pdf(path):
                             inventory_status='historical_seed_requires_current_verification'))
     return pd.DataFrame(rows)
 
-def run(root,source):
+def run(root,source,districts=('Lahore','Kasur')):
     df=parse_pdf(source) if source.suffix.lower()=='.pdf' else pd.read_csv(source,dtype=str).fillna('')
     if not {'name','district','address'}<=set(df): raise ValueError('Source needs name, district, address')
-    df=df[df.district.isin(['Lahore','Kasur'])].copy()
+    df=df[df.district.isin(districts)].copy()
     if df.empty: raise ValueError('No Lahore/Kasur BHUs found')
     for col in ['tehsil','union_council','source']:
         if col not in df: df[col]='official' if col=='source' else ''

@@ -1,0 +1,7 @@
+{
+  "unreachable_cells": 475,
+  "unreachable_population": 151888.6341161728,
+  "candidate_union_coverage_population": 7451072.198963642,
+  "optimum_covers_entire_reachable_union": true,
+  "included_collocated_records": 4
+}

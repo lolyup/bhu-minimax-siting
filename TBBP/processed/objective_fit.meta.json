@@ -1,0 +1,5 @@
+{
+  "threshold_min": 20,
+  "rank_rule": "Equal sum of distance and unweighted coverage-overlap ranks; ties retained",
+  "limitation": "Descriptive resemblance only. Buffer clinics excluded from distance; included in coverage."
+}

@@ -130,3 +130,391 @@ BHU_0350010010040140004,"Basic Health Unit, Daftoo, Kasur",Kasur,Kasur,Kasur,Daf
 BHU_0350010010040140003,"Basic Health Unit, Chathian Wala , Kasur",Kasur,Kasur,Kasur,Beddiyan,Village Chathianwala Tehsil & District Kasur,31.292812,74.512637,official,https://pshealthpunjab.gov.pk/Home/BHU,11488,True,official_directory_requires_location_and_operation_validation
 BHU_0350010010040140002,"Basic Health Unit, Burj Kalan, Kasur",Kasur,Kasur,Kasur,Rasool Nagar,Village Burj Kalan Near Ganda SIng Tehsil & District Kasur,31.030546,74.492126,official,https://pshealthpunjab.gov.pk/Home/BHU,11487,True,official_directory_requires_location_and_operation_validation
 BHU_0350010010040140001,"Basic Health Unit, Beroon Raja Jang, Kasur",Kasur,Kasur,Kasur,Baroon Raja Jung,Village Kot Hakim Ali Tehsil & District Kasur,31.252901,74.270008,official,https://pshealthpunjab.gov.pk/Home/BHU,11486,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140031,"Basic Health Unit, Mahmowali, Sheikhupura, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,,"Basic Health Unit, Mahmowali, Sheikhupura, Sheikhupura",0.0,0.0,official,https://pshealthpunjab.gov.pk/Home/BHU,14902,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140030,"Basic Health Unit, Jhabran, Sheikhupura , Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Jhabran,"Sheikhupura-Hafizabad Road, Jhabran, Sheikhupura",31.70877,73.98467,official,https://pshealthpunjab.gov.pk/Home/BHU,14665,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140014,"Basic Health Unit, Abdullah Pur Kolar, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Abdullah Pur Kolar,Abdullah Pur Kolar chak No:282 /R.B Tehsila Safdarabad,31.724007,73.531891,official,https://pshealthpunjab.gov.pk/Home/BHU,11936,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140013,"Basic Health Unit, Salar Bhattion, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Sallar Bhattian,"Sallar Bhattian , Tehsil Safdarabad",31.817474,73.659655,official,https://pshealthpunjab.gov.pk/Home/BHU,11935,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140012,"Basic Health Unit, Amer Kot, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Ratti Tibbi,"Amer Kot Chak No:11 Tehsil Safdarabad
+",31.781084,73.495815,official,https://pshealthpunjab.gov.pk/Home/BHU,11934,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140011,"Basic Health Unit, Kaki Rasool Pur Jattan , Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Jhandianwali,Kaki Rasool Pur Jattan Chak No:173/RB Tehsil Safdarabad,31.64902,73.649168,official,https://pshealthpunjab.gov.pk/Home/BHU,11933,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140010,"Basic Health Unit, Aadil Ghar , Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Mandiala,"Adil Garh Chak No:27 Tehsil Safdarabad
+",31.662543,73.615767,official,https://pshealthpunjab.gov.pk/Home/BHU,11932,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140009,"Basic Health Unit, Nawan Pind, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Nawan Pind,"Reheemabad Chak No 78/RB, Tehsil Safdarabad
+",31.693782,73.574106,official,https://pshealthpunjab.gov.pk/Home/BHU,11931,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140008,"Basic Health Unit, Mandiala, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Mandiala,"Mandiala Chak No:20Tehsil Safdarabad
+",31.696367,73.622587,official,https://pshealthpunjab.gov.pk/Home/BHU,11930,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140007,"Basic Health Unit, Ratti Tibbi, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Ratti Tibbi,"Ratti Tibbi Chak No;12 /RB Tehsil Safdarabad
+",31.753517,73.532628,official,https://pshealthpunjab.gov.pk/Home/BHU,11929,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140006,"Basic Health Unit, Ghanian Ghazi, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Cheena,"Ghanian Ghazi, Tehsil Safdarabad
+",31.867966,73.656954,official,https://pshealthpunjab.gov.pk/Home/BHU,11928,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140005,"Basic Health Unit, Mangat , Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Rehmanabad,"Mangat Chak No: 06/R.B Tehsil Safdarabad
+",31.798473,73.5617,official,https://pshealthpunjab.gov.pk/Home/BHU,11927,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140004,"Basic Health Unit, Qila Meer Zaman, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Dahban Kalan,"Qila Mir zaman Chak No :08 Safdarabad
+",31.771335,73.590021,official,https://pshealthpunjab.gov.pk/Home/BHU,11926,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140003,"Basic Health Unit, Deurhi, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Deorhi,"Deorhi Chak No 15/R.B Tehsil Safadarabad
+",31.718737,73.622747,official,https://pshealthpunjab.gov.pk/Home/BHU,11925,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140002,"Basic Health Unit, Malian Wala, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Jhandianwali,"Malian wali Chak:537/RB Tehsil Safdarabad
+",31.657642,73.697972,official,https://pshealthpunjab.gov.pk/Home/BHU,11924,True,official_directory_requires_location_and_operation_validation
+BHU_0350040060040140001,"Basic Health Unit, Bhalike, Safdar Abad, Sheikhupura",Sheikhupura,Safdar Abad,Safdar Abad,Bhalike,Bhalike Tehsil Safdarabad,31.73971,73.687361,official,https://pshealthpunjab.gov.pk/Home/BHU,11923,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140018,"Basic Health Unit, Lambray, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Lambray,"BHU Lambray, Lambray Village Ahdian Road, Near Qarshi hospital Tehsil Muridke",31.816055,74.366233,official,https://pshealthpunjab.gov.pk/Home/BHU,11919,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140017,"Basic Health Unit, Kirto, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Kirto,"BHU Kirto, Kirto Village Purana Narang Road Tehsil Muridke",31.908095,74.440522,official,https://pshealthpunjab.gov.pk/Home/BHU,11918,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140016,"Basic Health Unit, Kotli Virkan , Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Kotli Virkan,"BHU Kotli Virkan, Kotli Virkan, Dak-khana Narang, Tehsil Muridke",31.931711,74.491722,official,https://pshealthpunjab.gov.pk/Home/BHU,11917,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140014,"Basic Health Unit, Nangal Sahdan, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Hussain Pura,"BHU Nangal Sahdan, Near Govt. Girls High School Nangal Sahdan Tehsil Muridke",31.835175,74.267074,official,https://pshealthpunjab.gov.pk/Home/BHU,11915,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140013,"Basic Health Unit, Nangal KasWal, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Nangal Kaswal,"BHU Nangal Kaswala, Nangal Kaswala Village Tehsil Muridke",31.814968,74.295322,official,https://pshealthpunjab.gov.pk/Home/BHU,11914,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140012,"Basic Health Unit, Nangal Bucher, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Nangal Buchar,"BHU Nangal Buchar, Nangal Buchar Muridke Narowal Road, Dak-Khana Nangal Bucahr Tehsil Muridke",31.998625,74.516012,official,https://pshealthpunjab.gov.pk/Home/BHU,11913,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140011,"Basic Health Unit, Mehta Suja, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Mehta Suja,BHU Mehta Suja Lahore Narowal Road  village mehta suja tehsil muridke district sheikupura,31.967372,74.604724,official,https://pshealthpunjab.gov.pk/Home/BHU,11912,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140010,"Basic Health Unit, Maqbool Pur Miani, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Ratta Gujran,"BHU Maqbolpur Miyani, Maqbolpur Miyani, DakKhana Kas Sindhuwala Tehsil Muridke",31.77075,74.514245,official,https://pshealthpunjab.gov.pk/Home/BHU,11911,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140009,"Basic Health Unit, Ladhay Kay, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Ladheke,Narowal Road Near Narang Mandi Hardoo Ladheke,31.938838,74.530258,official,https://pshealthpunjab.gov.pk/Home/BHU,11910,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140008,"Basic Health Unit, Kathiala Virkan , Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Kuthiala Virkan,"Village Kuthiala Virkan, 8 KM Sheikhupura Road Muridke",31.822243,74.167047,official,https://pshealthpunjab.gov.pk/Home/BHU,11909,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140007,"Basic Health Unit, Jandiala Kalsan , Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Ratta Gujran,"BHU Jandiala Kalsan, Jandiala Kalsan, Kala Khatai Road, Dak-Khana Jandiala Kalsan Tehsil Muridke",31.848622,74.514936,official,https://pshealthpunjab.gov.pk/Home/BHU,11908,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140006,"Basic Health Unit, Herdo Beriar , Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Herdo Baryar,"BHU Herdo Bariar, village Baryar, BRB, Jeeto Gala Chowk, Muridkey , Sheikuphura ",31.916547,74.592475,official,https://pshealthpunjab.gov.pk/Home/BHU,11907,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140005,"Basic Health Unit, Ghorian Mughlan, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Kala Khatai,"BHU Goriyan Mughlan, Goriyan Mughlan Village, Kala kHatai Road, Dak-Khana Narang Mandi Tehsil Muridke ",31.780154,74.474952,official,https://pshealthpunjab.gov.pk/Home/BHU,11906,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140004,"Basic Health Unit, Gharial Kalan , Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Ghariyal Kalan,"BHU Ghariyal Kalan, Ghariyal Kalan, Stop Gandowal Sowa, Near Govt. Girls High School Dak-Khana Ghariyal KalanTehsil Muridke",32.00949,74.607136,official,https://pshealthpunjab.gov.pk/Home/BHU,11905,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140003,"Basic Health Unit, Dharore Muslim, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Dhror Muslim,"BHU Dhror Muslim, Dhoror Muslim Village Tehsil Muridke ",31.763744,74.367673,official,https://pshealthpunjab.gov.pk/Home/BHU,11904,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140002,"Basic Health Unit, Chak No. 34, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Noon,"BHU Chak # 34, Chak # 34 Village road Dak-Khana Ravi rayyan Tesil Muridke",31.765159,74.228325,official,https://pshealthpunjab.gov.pk/Home/BHU,11903,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140001,"Basic Health Unit, Ahdian, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Ahdian,"BHU Ahdian, Ahdian Village Dak Khana Ahdian purana Narang Road Tehsil Muridke",31.851243,74.425678,official,https://pshealthpunjab.gov.pk/Home/BHU,11902,True,official_directory_requires_location_and_operation_validation
+BHU_0350040030040140006,"Basic Health Unit, Kot Mehmood , Sharaqpur, Sheikhupura",Sheikhupura,Sharaqpur,Sharaqpur,Kot Mehmood,Basic Health Unit Jlal pur Tehsil Sharaqpur sharif,31.501992,74.055474,official,https://pshealthpunjab.gov.pk/Home/BHU,11898,True,official_directory_requires_location_and_operation_validation
+BHU_0350040030040140005,"Basic Health Unit, Tenday Lad Way, Sharaqpur, Sheikhupura",Sheikhupura,Sharaqpur,Sharaqpur,Tenday Ladhway,Basic Health Unit  Tenday Ladhway Tehsil Sharaqpur sharif,31.424122,74.053248,official,https://pshealthpunjab.gov.pk/Home/BHU,11897,True,official_directory_requires_location_and_operation_validation
+BHU_0350040030040140004,"Basic Health Unit, Qila Lal Singh , Sharaqpur, Sheikhupura",Sheikhupura,Sharaqpur,Sharaqpur,Qila Lal Singh,Basic Health Unit Qila Lal Singh Tehsil Sharaqpur sharif,31.501434,74.089555,official,https://pshealthpunjab.gov.pk/Home/BHU,11896,True,official_directory_requires_location_and_operation_validation
+BHU_0350040030040140003,"Basic Health Unit, Marh Bhangwan, Sharaqpur, Sheikhupura",Sheikhupura,Sharaqpur,Sharaqpur,Marh Bhangwan,Basic Health Unit Marh Bhanwan Tehsil Sharaqpur sharif,31.571025,74.074835,official,https://pshealthpunjab.gov.pk/Home/BHU,11895,True,official_directory_requires_location_and_operation_validation
+BHU_0350040030040140002,"Basic Health Unit, Fatho Wala, Sharaqpur, Sheikhupura",Sheikhupura,Sharaqpur,Sharaqpur,Fattuwala,Basic Health Unit Fattuwala Tehsil Sharaqpur sharif,31.441297,74.032957,official,https://pshealthpunjab.gov.pk/Home/BHU,11894,True,official_directory_requires_location_and_operation_validation
+BHU_0350040030040140001,"Basic Health Unit, Dhamke, Sharaqpur, Sheikhupura",Sheikhupura,Sharaqpur,Sharaqpur,Dhamke,"Basic Health Unit Dhamke Tehsil Sharaqpur sharif,",31.543578,74.164298,official,https://pshealthpunjab.gov.pk/Home/BHU,11893,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140014,"Basic Health Unit, Burj Attari Village, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Burj Attari,BHU Burj Attari Main Sheikhupura Road Tehsil Ferozewala District Sheikhupura,31.569182,74.201092,official,https://pshealthpunjab.gov.pk/Home/BHU,11890,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140015,"Basic Health Unit, Vandala Nasir Khan, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Qila Sattar Shah,"BHU Vandala Nasir Khan, Vandala Nasir Khan Village Vandala Nasir Khan, Tehsil Ferozewala",34.6453684,74.159884,official,https://pshealthpunjab.gov.pk/Home/BHU,11889,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140012,"Basic Health Unit, Vandala Dial Shah, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Wandala Dial Shah,BHU Wandala Dial Shah dubai chowk wandla dia shah Tehsil Ferozewala District Sheikhupura,31.635936,74.265995,official,https://pshealthpunjab.gov.pk/Home/BHU,11888,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140011,"Basic Health Unit, Sharaq Pur Khurd, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Sharaq Pur Khurd,BHU Sharqpur Khurd Jamal Town Sharqpur Khurd Tehsil Ferozewala District Sheikhupura,31.636564,74.228799,official,https://pshealthpunjab.gov.pk/Home/BHU,11887,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140021,"Basic Health Unit, Pindi Machhian, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Qila Satar Shah,"BHU Pindi Machian, opposite Chand Bagh School Tehsil Muridke",31.788602,74.147882,official,https://pshealthpunjab.gov.pk/Home/BHU,11886,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140009,"Basic Health Unit, Nizam Pura Dhacca, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Nizampur Dacca,BHU Nizampur Dacca Near Millat Factory Tehsil Ferozewala District Sheikhupra,31.618618,74.258262,official,https://pshealthpunjab.gov.pk/Home/BHU,11885,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140008,"Basic Health Unit, Khan Pur, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Khanpur,"Nabipur Stop Khanpur, Tehsil Ferozewala District Sheikhupura",31.675525,74.110874,official,https://pshealthpunjab.gov.pk/Home/BHU,11884,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140007,"Basic Health Unit, Mandhiali, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Mandiali,BHU Mandiali main Mandiali Stop Tehsil Ferozewala District Sheikhupura,31.662686,74.167274,official,https://pshealthpunjab.gov.pk/Home/BHU,11883,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140006,"Basic Health Unit, Luban Wala, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Lubanwala,BHU Lubanwala near Police Chowki Lubawnala Tehisl Ferozewala District Sheikhupuara,31.73227,74.424137,official,https://pshealthpunjab.gov.pk/Home/BHU,11882,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140005,"Basic Health Unit, Kot Pindi Das, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Kot Pindi Das,BHU Kot Pindi Das Tehsil Ferozewala District Sheikhupura,31.713402,74.182199,official,https://pshealthpunjab.gov.pk/Home/BHU,11881,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140004,"Basic Health Unit, Feroze Wala Village, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Urban Ferozewala,"BHU Ferozewala Village, near Ferozewala Qabristan Tehsil Ferozewala District Sheikhupura",31.651373,74.255527,official,https://pshealthpunjab.gov.pk/Home/BHU,11880,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140003,"Basic Health Unit, Chak No. 44, Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Chak 44,"BHU Chak 44, Dakhana Chak 44 Tehsil Ferozewala District Sheikhupura
+",31.731328,74.273787,official,https://pshealthpunjab.gov.pk/Home/BHU,11879,True,official_directory_requires_location_and_operation_validation
+BHU_0350040040040140019,"Basic Health Unit, Bhian Wala, Muridkey, Sheikhupura",Sheikhupura,Muridkey,Muridkey,Bhianwala,"BHU Bhianwala, Bhianwala, Dakhana Muridke Tehsil Muridke ",31.774918,74.210844,official,https://pshealthpunjab.gov.pk/Home/BHU,11878,True,official_directory_requires_location_and_operation_validation
+BHU_0350040020040140001,"Basic Health Unit, Babakwal , Ferozewala, Sheikhupura",Sheikhupura,Ferozewala,Ferozewala,Barth,BHU Babakwal near Bangla New Chohan Kala Khatai Road Tehsil Ferozewala District Sheikhuupra,31.700852,74.364454,official,https://pshealthpunjab.gov.pk/Home/BHU,11877,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140028,"Basic Health Unit, Warn, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Warn,"Basic Health Unit WarnTehsil and District Sheikhupura
+",31.808376,73.88089,official,https://pshealthpunjab.gov.pk/Home/BHU,11873,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140027,"Basic Health Unit, Veerkay Bath, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Veerkey Bath,Basic Health Unit Veerkey Bath Tehsil and District Sheikhupura,31.884142,73.767912,official,https://pshealthpunjab.gov.pk/Home/BHU,11872,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140026,"Basic Health Unit, Tibbi Humbo, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Tibbi Humbo,Basic Health Unit Tibbi Humbo Tehsil and District Sheikhupura,31.618812,73.852884,official,https://pshealthpunjab.gov.pk/Home/BHU,11871,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140025,"Basic Health Unit, Sahoki Malian, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Sahoki Malian,"Basic Health Unit Sahoki Mallian Tehsil and District Sheikhupura
+",31.709404,74.067652,official,https://pshealthpunjab.gov.pk/Home/BHU,11870,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140024,"Basic Health Unit, Ranikay, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Ranikey,"Basic Health Unit Ranikey Tehsil and District Sheikhupura
+",31.739841,73.938856,official,https://pshealthpunjab.gov.pk/Home/BHU,11869,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140023,"Basic Health Unit, Mudwala Khurd, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Mudwala,Village Mudwala,31.631752,74.073923,official,https://pshealthpunjab.gov.pk/Home/BHU,11868,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140022,"Basic Health Unit, Mirza Virkan, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Mirza Virkan,Basich Health Unit Mirza Virkan Tehsil and District Sheikhupura,31.79101,73.97465,official,https://pshealthpunjab.gov.pk/Home/BHU,11867,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140021,"Basic Health Unit, Malian Kalan, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Mallian Kalan,Basich Health Unit Mallian Kalan Tehsil and District Sheikhupura,31.769429,74.072109,official,https://pshealthpunjab.gov.pk/Home/BHU,11866,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140020,"Basic Health Unit, Makki No. 460, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Makki-460,Basich Health Unit Makki-460 Tehsil and District Sheikhupura,31.653467,73.791889,official,https://pshealthpunjab.gov.pk/Home/BHU,11865,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140019,"Basic Health Unit, Lagar, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Lagar,Basich Health Unit Lagar Tehsil and District Sheikhupura,31.62969502878553,73.76544578977757,official,https://pshealthpunjab.gov.pk/Home/BHU,11864,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140018,"Basic Health Unit, Kot Sohnda, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Kot Sohanda,Kot Sohnda Tehsil & District Sheikhupura,31.772838,73.776392,official,https://pshealthpunjab.gov.pk/Home/BHU,11863,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140017,"Basic Health Unit, Kalokay, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Kaloke,Kaloke Tehsil & District Sheikhupura,31.772608,73.899313,official,https://pshealthpunjab.gov.pk/Home/BHU,11862,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140016,"Basic Health Unit, Kakkar Gil, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Kakar Gill,"Kakar Gill, Tehsil Sheikhupura, District Sheikhupura",31.869176,73.7886,official,https://pshealthpunjab.gov.pk/Home/BHU,11861,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140015,"Basic Health Unit, Jatri Kohna, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Jatri Kohna,"Jatri Kohna, Tehsil Sheikhupura",31.688584,73.733537,official,https://pshealthpunjab.gov.pk/Home/BHU,11860,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140014,"Basic Health Unit, Hoykay, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Hoekey,Basich Health Unit Hoeke Tehsil and District Sheikhupura,31.562342,73.951802,official,https://pshealthpunjab.gov.pk/Home/BHU,11859,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140013,"Basic Health Unit, Herdo Bandoke, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Hardo Mandoke,Basich Health Unit Hardo Bandoke Tehsil and District Sheikhupura,31.793151,73.823629,official,https://pshealthpunjab.gov.pk/Home/BHU,11858,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140012,"Basic Health Unit, Gajiana Nau, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Gujiana Nou,Basich Health Unit Gujiana Nou Tehsil and District Sheikhupura,31.845842,73.749027,official,https://pshealthpunjab.gov.pk/Home/BHU,11857,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140011,"Basic Health Unit, Ghang Village, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Ghang,Basich Health Unit Ghang Tehsil and District Sheikhupura,31.704037,73.900594,official,https://pshealthpunjab.gov.pk/Home/BHU,11856,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140010,"Basic Health Unit, Feroze Wattwan, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Ferozwattuwa,Basich Health Unit Ferozwattuwan Village Tehsil and District Sheikhupura,31.591812,73.808483,official,https://pshealthpunjab.gov.pk/Home/BHU,11855,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140009,"Basic Health Unit, Farooq Abad Village, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Farooqabad,"Basich Health Unit Farooqabad Village Tehsil and District Sheikhupura
+",31.749939,73.807424,official,https://pshealthpunjab.gov.pk/Home/BHU,11854,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140008,"Basic Health Unit, Esher Key, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Esherkey,"Basich Health Unit Esherkey Tehsil and District Sheikhupura
+",31.826367,73.819217,official,https://pshealthpunjab.gov.pk/Home/BHU,11853,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140007,"Basic Health Unit, Damoana, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Damuana,"Basich Health Unit Damuana Tehsil and District Sheikhupura
+",31.694785,73.943151,official,https://pshealthpunjab.gov.pk/Home/BHU,11852,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140006,"Basic Health Unit, Chappa , Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Chappa,"Basich Health Unit Chappa Tehsil and District Sheikhupura
+",31.751445,73.976461,official,https://pshealthpunjab.gov.pk/Home/BHU,11851,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140005,"Basic Health Unit, Bhikhi, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Bhiki,Basich Health Unit Bhikhi Tehsil and District Sheikhupura,31.620819,73.90864,official,https://pshealthpunjab.gov.pk/Home/BHU,11850,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140004,"Basic Health Unit, Ajnian Wala, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Ajnianwala,Basic Health Unit Ajnianwala Tehsil and District Sheikhupura,31.938394,73.77113,official,https://pshealthpunjab.gov.pk/Home/BHU,11849,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140003,"Basic Health Unit, Bhathal, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Bathal,Basich Health Unit Bhathal Tehsil and District Sheikhupura,31.634101,74.003542,official,https://pshealthpunjab.gov.pk/Home/BHU,11848,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140002,"Basic Health Unit, Bahu Mann, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Bahuman,Basich Health Unit Bahuman Tehsil and District Sheikhupura,31.612606,73.934435,official,https://pshealthpunjab.gov.pk/Home/BHU,11847,True,official_directory_requires_location_and_operation_validation
+BHU_0350040010040140001,"Basic Health Unit, Ammoke Village, Sheikhupura",Sheikhupura,Sheikhupura,Sheikhupura,Amonkey,Basich Health Unit Amonkey Tehsil and District Sheikhupura,31.804078,74.012904,official,https://pshealthpunjab.gov.pk/Home/BHU,11846,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140011,"Basic Health Unit Marh Balochan, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Marhbalochan,"Mauza Marh Balochan Tehsil Sangla Hill
+",31.778177,73.4371734,official,https://pshealthpunjab.gov.pk/Home/BHU,12024,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140010,"Basic Health Unit, Bhoroo, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Sathali,"Mauza Hunjli Tehsil Sangla Hill
+",31.6619545,73.52554629999997,official,https://pshealthpunjab.gov.pk/Home/BHU,12023,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140008,"Basic Health Unit Bhulair Chak No. 119 , Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Bhullair 119,"Mauza Basic Health Bhullair  119 Tehsil Sangla Hill
+",31.72911359999999,73.34510410000007,official,https://pshealthpunjab.gov.pk/Home/BHU,12022,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140007,"Basic Health Unit, Pandorian Chak No. 122, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Pandorian,"Mauza Pandorian Tehsil Sangla Hill
+",31.7577289,73.29442169999993,official,https://pshealthpunjab.gov.pk/Home/BHU,12021,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140006,"Basic Health Unit, Pakhariwal Chak No. 32, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Sathali,"Mauza Pakhariwal Tehsil Sangla Hill
+",31.6604812,73.47252700000001,official,https://pshealthpunjab.gov.pk/Home/BHU,12020,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140005,"Basic Health Unit, Kot Rehmat Khan, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Langowal,"Mauza Kot Rehmat Khan Tehsil Sangla Hill
+",31.7363094,73.45646160000001,official,https://pshealthpunjab.gov.pk/Home/BHU,12019,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140004,"Basic Health Unit, Baddo Malhi, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Baddo Mali,"Mauza Baddo Malhi Tehsil Sangla Hill
+",31.7579352,73.38781589999996,official,https://pshealthpunjab.gov.pk/Home/BHU,12018,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140003,"Basic Health Unit Marrar 45, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Marrar 45,"Mauza Marrar 45 Tehsil Sangla Hill
+",31.708496,73.400219,official,https://pshealthpunjab.gov.pk/Home/BHU,12017,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140002,"Basic Health Unit, Marrar 42, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Juggian,"Mauza Marrar 42 Tehsil Sangla Hill
+",31.6743907,73.40645789999996,official,https://pshealthpunjab.gov.pk/Home/BHU,12016,True,official_directory_requires_location_and_operation_validation
+BHU_0350060040040140001,"Basic Health Unit Marrar Chak No. 41RB, Sangla Hill, Nankana Sahib",Nankana Sahib,Sangla Hill,Sangla Hill,Marrar 41,"Mauza Marrar 41 Tehsil Sangla Hill
+",31.660994,73.435294,official,https://pshealthpunjab.gov.pk/Home/BHU,12015,True,official_directory_requires_location_and_operation_validation
+BHU_0350060030040140009,"Basic Health Unit Nathuwala, Shah Kot, Nankana Sahib",Nankana Sahib,Shah Kot,Shah Kot,Nathowala,"Nathowala
+",31.5650436,73.57723110000006,official,https://pshealthpunjab.gov.pk/Home/BHU,12006,True,official_directory_requires_location_and_operation_validation
+BHU_0350060030040140008,"Basic Health Unit Tiwana Chak No. 50/RB, Shah Kot, Nankana Sahib",Nankana Sahib,Shah Kot,Shah Kot,Kari Wala,"Tiwana
+",31.5983186,73.46368910000001,official,https://pshealthpunjab.gov.pk/Home/BHU,12005,True,official_directory_requires_location_and_operation_validation
+BHU_0350060030040140007,"Basic Health Unit Dalla Nangal, Shah Kot, Nankana Sahib",Nankana Sahib,Shah Kot,Shah Kot,Dalla Jermian,"Dalla Nangal
+",31.6104385,73.53438159999996,official,https://pshealthpunjab.gov.pk/Home/BHU,12004,True,official_directory_requires_location_and_operation_validation
+BHU_0350060030040140006,"Basic Health Unit, Islam Nagar, Shah Kot, Nankana Sahib",Nankana Sahib,Shah Kot,Shah Kot,Chak No.82,"Islam Nagar
+",31.6423189,73.54895099999999,official,https://pshealthpunjab.gov.pk/Home/BHU,12003,True,official_directory_requires_location_and_operation_validation
+BHU_0350060030040140005,"Basic Health Unit Panwan, Shah Kot, Nankana Sahib",Nankana Sahib,Shah Kot,Shah Kot,Panwan,"Panwan
+",31.587028,73.596466,official,https://pshealthpunjab.gov.pk/Home/BHU,12002,True,official_directory_requires_location_and_operation_validation
+BHU_0350060030040140004,"Basic Health Unit Burala, Shah Kot, Nankana Sahib",Nankana Sahib,Shah Kot,Shah Kot,Kot Nizam Din,"Burala Village
+",31.5406942,73.5314366,official,https://pshealthpunjab.gov.pk/Home/BHU,12001,True,official_directory_requires_location_and_operation_validation
+BHU_0350060030040140001,"Basic Health Unit, Bhola Chak No. 178, Shah Kot, Nankana Sahib",Nankana Sahib,Shah Kot,Shah Kot,Nathowala,"Bhola Chak
+",31.523248,73.633498,official,https://pshealthpunjab.gov.pk/Home/BHU,11999,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140031,"Basic Health Unit Youngsonabad, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Chak No.5,"Mauza Youngsonabad Tehsil & District Nankana Sahib
+",31.483521,73.6225283,official,https://pshealthpunjab.gov.pk/Home/BHU,11977,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140030,"Basic Health Unit, Thatha Ismail Pur, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Namdar,"Mauza Thatha Ismail Pur Tehsil & District Nankana Sahib
+",31.363484,73.76470130000007,official,https://pshealthpunjab.gov.pk/Home/BHU,11976,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140029,"Basic Health Unit, Fateh Darya, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Miran Pur,"Mauza Fateh Darya Tehsil & District Nankana Sahib
+",31.4819258,73.87910740000007,official,https://pshealthpunjab.gov.pk/Home/BHU,11975,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140028,"Basic Health Unit, Nabi Pur Piran, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Nabi Pur Piran,"Mauza Nabi Pur Piran Tehsil & District Nankana Sahib
+",31.4009,73.73818,official,https://pshealthpunjab.gov.pk/Home/BHU,11974,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140027,"Basic Health Unit, Bahawal Kot, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Machrala,Village Bahawal Kot Tehsil & District Nankana Sahib,31.538382,73.739211,official,https://pshealthpunjab.gov.pk/Home/BHU,11973,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140026,"Basic Health Unit Chak No. 6GB, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Chak No.12 ,"Mauza Chak NO.6 Ram Nager Tehsil & District Nankana Sahib
+",31.5194531,73.60210619999998,official,https://pshealthpunjab.gov.pk/Home/BHU,11972,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140025,"Basic Health Unit , Buddha, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Shareen Jhangar,"Village Buddha Tehsil & District Nankana Sahib
+",31.4823113,73.79315589999999,official,https://pshealthpunjab.gov.pk/Home/BHU,11971,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140024,"Basic Health Unit, Mehar Pur, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Mehar Pur,"Mauza Mehar Pur Tehsil & District Nankana Sahib
+",31.119563,73.436517,official,https://pshealthpunjab.gov.pk/Home/BHU,11970,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140023,"Basic Health Unit, Doday, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Fatha Thatha,"Mauza Dodday Tehsil & District Nankana Sahib
+",31.3745253,73.8448469,official,https://pshealthpunjab.gov.pk/Home/BHU,11969,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140022,"Basic Health Unit Khiaray Kalan, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Khiaray Kalan,"Mauza Khiaray Kalan Tehsil & District Nankana Sahib
+",31.3948088,73.77573239999992,official,https://pshealthpunjab.gov.pk/Home/BHU,11968,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140021,"Basic Health Unit Kot Nau Bahar, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Kot Nou Bahar,"Mauza Kot Nau Bahar Tehsil & District Nankana Sahib
+",31.386325,73.779352,official,https://pshealthpunjab.gov.pk/Home/BHU,11967,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140020,"Basic Health Unit, Kot Fazal, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Namdar,"Mauza Kot Fazal Tehsil & District Nankana Sahib
+",31.3072854,73.70401919999995,official,https://pshealthpunjab.gov.pk/Home/BHU,11966,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140019,"Basic Health Unit,  Chak No. 9/62, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Shah Bilawal,"Mauza Chak No.9/62 Tehsil & District Nankana Sahib
+",31.2231446,73.57339960000002,official,https://pshealthpunjab.gov.pk/Home/BHU,11965,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140018,"Basic Health Unit, Mora, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Mora,"Mauza Mora Kalan Tehsil & District Nankana Sahib
+",31.3047678,73.74631469999997,official,https://pshealthpunjab.gov.pk/Home/BHU,11964,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140017,"Basic Health Unit, Kot Tahir, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Chaind Pur,"Mauza Kot Tahir Tehsil & District Nankana Sahib
+",31.2145657,73.69997310000008,official,https://pshealthpunjab.gov.pk/Home/BHU,11963,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140016,"Basic Health Unit, Martin Pur, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Chak No.5,"Mauza Martin Pur Tehsil & District Nankana Sahib
+",31.4646865,73.60799420000001,official,https://pshealthpunjab.gov.pk/Home/BHU,11962,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140015,"Basic Health Unit , Chak No. 13 Randhir, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Chak No.13 ,"Mauza Chak No.13GB Randheer Tehsil & District Nankana Sahib
+",31.4962653,73.52522039999997,official,https://pshealthpunjab.gov.pk/Home/BHU,11961,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140014,"Basic Health Unit, Chak Hyderabad, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Chak Hyderabad,Mauza Chak Hyderabad Tehsil & District Nankana Sahib,31.1828762,73.55278720000001,official,https://pshealthpunjab.gov.pk/Home/BHU,11960,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140013,"Basic Health Unit Chak No. 17 Karyal, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Chak No.12 ,"Chak No.17 Karyal Mauza Karyal Tehsil & District Nankana Sahib
+",31.4796094,73.49012760000005,official,https://pshealthpunjab.gov.pk/Home/BHU,11959,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140012,"Basic Health Unit, Lurka, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Lurka,"Mauza Lurka Tehsil & District Nankana Sahib
+",31.24128259999999,73.64846999999997,official,https://pshealthpunjab.gov.pk/Home/BHU,11958,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140011,"Basic Health Unit, Chand Pur, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Haft Madar,"Mauza Chand Pur Chak No.4 Tehsil & District Nankana Sahib
+",31.3165019,73.84264150000001,official,https://pshealthpunjab.gov.pk/Home/BHU,11957,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140009,"Basic Health Unit Chandar Nagar, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Chak No.4,"Mauza Chandar Nagar Tehsil & District Nankana Sahib
+",31.5372351,73.68874570000003,official,https://pshealthpunjab.gov.pk/Home/BHU,11956,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140008,"Basic Health Unit, Thatha Bhattian, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Shah Bilawal,"Mauza Thatha Bhattian Tehsil & District Nankana Sahib
+",31.166888,73.471075,official,https://pshealthpunjab.gov.pk/Home/BHU,11955,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140007,"Basic Health Unit Mithran Pur, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Ganesh Pur,"Mauza Mithran Pur Tehsil & District Nankana Sahib
+",31.3723255,73.9785584,official,https://pshealthpunjab.gov.pk/Home/BHU,11954,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140006,"Basic Health Unit, Malka Haji, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Malka Haji,"Mauza Malka Haji Tehsil & District Nankana Sahib
+",31.1422534,73.51891969999997,official,https://pshealthpunjab.gov.pk/Home/BHU,11953,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140005,"Basic Health Unit Haft Maddar, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Haft Madar,"Mauza Haft Mader Tehsil & District Nankana Sahib
+",31.27652759999999,73.87277990000007,official,https://pshealthpunjab.gov.pk/Home/BHU,11952,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140004,"Basic Health Unit Machora, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Machora,"Mauza Machora Hashim Tehsil & District Nankana Sahib
+",31.1812514,73.60431419999998,official,https://pshealthpunjab.gov.pk/Home/BHU,11951,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140003,"Basic Health Unit Kot Bini Das, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Kot Bini Das,"Mauza Mangu Taru Tehsil & District Nankana Sahib
+",31.2715036,73.79043960000001,official,https://pshealthpunjab.gov.pk/Home/BHU,11950,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140002,"Basic Health Unit, Fatha Thatha, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Fatha Thatha,"Mauza Chokairi Tehsil & District Nankana Sahib
+",31.4434349,73.78088000000002,official,https://pshealthpunjab.gov.pk/Home/BHU,11949,True,official_directory_requires_location_and_operation_validation
+BHU_0350060010040140001,"Basic Health Unit Kot Hussain, Nankana Sahib",Nankana Sahib,Nankana Sahib,Nankana Sahib,Kot Hussain,"Mauza Kot Hussain Khan Tehsil & District Nankana Sahib
+",31.3968489,73.68967350000003,official,https://pshealthpunjab.gov.pk/Home/BHU,11948,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140051,"Basic Health Unit, Phullan Toli, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,,"Basic Health Unit, Phullan Toli, Depal Pur, Okara",,,official,https://pshealthpunjab.gov.pk/Home/BHU,26548,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140050,"Not Functional, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,,"Not Functional, Depal Pur, Okara",,,official,https://pshealthpunjab.gov.pk/Home/BHU,26547,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140020,"Basic Health Unit, Bazeeda, Okara",Okara,Renala Khurd,Renala Khurd,,"Basic Health Unit, Bazeeda, Okara",,,official,https://pshealthpunjab.gov.pk/Home/BHU,26546,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140033,"Basic Health Unit, Mardani, Okara",Okara,Okara,Okara,,"Basic Health Unit, Mardani, Okara",,,official,https://pshealthpunjab.gov.pk/Home/BHU,26545,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140032,"Basic Health Unit, 53/2-L, Okara",Okara,Okara,Okara,,"Basic Health Unit, 53/2-L, Okara",0.0,0.0,official,https://pshealthpunjab.gov.pk/Home/BHU,26544,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140049,"Basic Health Unit, Malhu Sheikhooke, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Naama Jindeka,"Malu Shiekhuka
+",30.367189,73.716784,official,https://pshealthpunjab.gov.pk/Home/BHU,13582,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140048,"Basic Health Unit, Jamal kot, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Jamal Kot,"Jamal Kot
+",30.450707,73.83875,official,https://pshealthpunjab.gov.pk/Home/BHU,13581,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140047,"Basic Health Unit, Mahroof, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Maroof,"Maroof
+",30.555272,73.864975,official,https://pshealthpunjab.gov.pk/Home/BHU,13580,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140046,"Basic Health Unit, Mari Kamboh, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Farid Pur Suhag,"Mari Kamboh
+",30.517144,73.688371,official,https://pshealthpunjab.gov.pk/Home/BHU,13579,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140045,"Basic Health Unit, Chak No 3-SP, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Wasaway Wala,"3/SP
+",30.443578,73.61579,official,https://pshealthpunjab.gov.pk/Home/BHU,13578,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140044,"Basic Health Unit, Bulaywal, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Mahanat Darshan,"Bulewal
+",30.447552,73.797215,official,https://pshealthpunjab.gov.pk/Home/BHU,13577,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140043,"Basic Health Unit, Niki Maneki, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Mahanat Darshan,"Niki Maniki
+",30.39675,73.809093,official,https://pshealthpunjab.gov.pk/Home/BHU,13576,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140042,"Basic Health Unit, Mahant Darshan, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Mahanat Darshan,"Mahanat Darshan
+",30.414249,73.770034,official,https://pshealthpunjab.gov.pk/Home/BHU,13575,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140041,"Basic Health Unit, Mancharian, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Mancharian,"Mancharian
+",30.614384,73.701427,official,https://pshealthpunjab.gov.pk/Home/BHU,13574,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140040,"Basic Health Unit, Chishti Qutabdin, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Kani pur,"Cgishti Qutab Din
+",30.563396,73.78036,official,https://pshealthpunjab.gov.pk/Home/BHU,13573,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140039,"Basic Health Unit, Bhutta Muhabat, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Bhutta Mohabbat,"Bhutta Mohabbat
+",30.830732,73.840152,official,https://pshealthpunjab.gov.pk/Home/BHU,13572,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140038,"Basic Health Unit, Kani Pur, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Kani pur,"Kani pur
+",30.599509,73.822299,official,https://pshealthpunjab.gov.pk/Home/BHU,13571,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140037,"Basic Health Unit, Chak Shah Muhammad, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Chipli Pur,"Chipli Pur
+",30.651262,73.550473,official,https://pshealthpunjab.gov.pk/Home/BHU,13570,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140036,"Basic Health Unit, Pipli Pahar, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Pipli Pahar,"Pipli Pahar
+",30.651041,73.516376,official,https://pshealthpunjab.gov.pk/Home/BHU,13569,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140035,"Basic Health Unit, Chak Shamdin Wahgra, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Ratta Khana,"Sham Din
+",30.730933,73.69627,official,https://pshealthpunjab.gov.pk/Home/BHU,13568,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140034,"Basic Health Unit, Ratta Khana, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Ratta Khana,"Ratta Khana
+",30.697595,73.657071,official,https://pshealthpunjab.gov.pk/Home/BHU,13567,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140033,"Basic Health Unit, Mazhar Abad, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Mazhar Abad,"Mazhar Abad
+",30.684945,73.717254,official,https://pshealthpunjab.gov.pk/Home/BHU,13566,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140032,"Basic Health Unit, Shareen Mafi, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Awan Kalan,"Awan Kalan
+",30.717139,73.748184,official,https://pshealthpunjab.gov.pk/Home/BHU,13565,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140031,"Basic Health Unit, Qadir Abad, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Qadar Abad,"Qadar Abad
+",30.710652,73.955753,official,https://pshealthpunjab.gov.pk/Home/BHU,13564,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140030,"Basic Health Unit, Pandat Manfal Pur, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Pandat Manfool Pur,"Pandat Manfool Pur
+",30.53707,73.698535,official,https://pshealthpunjab.gov.pk/Home/BHU,13563,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140029,"Basic Health Unit, Wandla jagir, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Shah Nawaz,"Wendla Jageer
+",30.564243,73.621452,official,https://pshealthpunjab.gov.pk/Home/BHU,13562,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140028,"Basic Health Unit, Proban Abad, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Shah Nawaz,"Proban Abad
+",30.566137,73.525947,official,https://pshealthpunjab.gov.pk/Home/BHU,13561,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140027,"Basic Health Unit, Chak Fazal Shah, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Qila Jouwaindh Singh,"Qila Jouwaindh Singh
+",30.720112,73.612749,official,https://pshealthpunjab.gov.pk/Home/BHU,13560,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140026,"Basic Health Unit, Chak No 42-D Kalan, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Sobha Ram,"Sobha Ram
+",30.713441,73.553827,official,https://pshealthpunjab.gov.pk/Home/BHU,13559,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140025,"Basic Health Unit, Qila Tara Singh, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Qila Tara Singh,"Qila Tara Singh
+",30.671926,73.616167,official,https://pshealthpunjab.gov.pk/Home/BHU,13558,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140024,"Basic Health Unit, Bahawal Das, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Amli Moti,"Bhawaldas
+",30.586632,73.653669,official,https://pshealthpunjab.gov.pk/Home/BHU,13557,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140023,"Basic Health Unit, Amli Moti, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Amli Moti,"Amli Moti
+",30.616019,73.603049,official,https://pshealthpunjab.gov.pk/Home/BHU,13556,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140022,"Basic Health Unit, Hakoomat Garh, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Bareet Bawa,"Hakoomat Garh
+",30.430284,73.729683,official,https://pshealthpunjab.gov.pk/Home/BHU,13555,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140021,"Basic Health Unit, Behlol Pur, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Behlol Pur,"Behlol Pur
+",30.694224,73.799425,official,https://pshealthpunjab.gov.pk/Home/BHU,13554,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140020,"Basic Health Unit, Kuaki Bahawal, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Bunga Salha,"Kuweki Bhawal
+",30.570806,73.745786,official,https://pshealthpunjab.gov.pk/Home/BHU,13553,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140019,"Basic Health Unit, Doula Mehar Chand, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Bunga Salha,"Dola Mehar Chand
+",30.505898,73.773626,official,https://pshealthpunjab.gov.pk/Home/BHU,13552,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140018,"Basic Health Unit, Bhuman Shah, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Bhuman Shah,"Bhuman Shah
+",30.525689,73.657931,official,https://pshealthpunjab.gov.pk/Home/BHU,13551,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140017,"Basic Health Unit, Nehran Wala, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Shah Yakka,"Nehranwala
+",30.600479,73.461658,official,https://pshealthpunjab.gov.pk/Home/BHU,13550,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140016,"Basic Health Unit, Guddar Malkana, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Guddar Malkana,"Guddar Malkana
+",30.734854,74.02516,official,https://pshealthpunjab.gov.pk/Home/BHU,13549,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140015,"Basic Health Unit, Rukan Pura, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Rukan Pura,"Rukan Pura
+",30.606538,73.917333,official,https://pshealthpunjab.gov.pk/Home/BHU,13548,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140014,"Basic Health Unit, Nehal Mahar, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Jamal Kot,"Nehal Mahar
+",30.497913,73.87096,official,https://pshealthpunjab.gov.pk/Home/BHU,13547,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140013,"Basic Health Unit, Rohela Tejeka, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Roheila Teijeka,"Roheila Teijeka
+",30.526049,73.947821,official,https://pshealthpunjab.gov.pk/Home/BHU,13546,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140012,"Basic Health Unit, Bhella Ghulab Singh, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Bheela Gulab Singh,"Bheela Gulab Singh
+",30.701337,74.067035,official,https://pshealthpunjab.gov.pk/Home/BHU,13545,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140011,"Basic Health Unit, Faizabad, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Muhammad Nagar,"Faiz Abad
+",30.567032,73.922252,official,https://pshealthpunjab.gov.pk/Home/BHU,13544,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140010,"Basic Health Unit, Muhammad Nagar, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Muhammad Nagar,"Muhammad Nagar
+",30.574968,73.981634,official,https://pshealthpunjab.gov.pk/Home/BHU,13543,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140009,"Basic Health Unit, Attari, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Kalear Kalan,"Attari
+",30.613262,74.025058,official,https://pshealthpunjab.gov.pk/Home/BHU,13542,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140008,"Basic Health Unit, Jandran Kalan, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Rajowal,"Jandran Kalan
+",30.745003,73.932742,official,https://pshealthpunjab.gov.pk/Home/BHU,13541,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140007,"Basic Health Unit, Rajowal, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Rajowal,"Rajowal
+",30.809146,73.907084,official,https://pshealthpunjab.gov.pk/Home/BHU,13540,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140006,"Basic Health Unit, Bhon Manzabata, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Bhoun Manzabata,"Bhoun Manzabata
+",30.655054,73.819819,official,https://pshealthpunjab.gov.pk/Home/BHU,13539,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140005,"Basic Health Unit, Badri Das, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Phulan Toli,"Badri Das
+",30.672602,73.860561,official,https://pshealthpunjab.gov.pk/Home/BHU,13538,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140004,"Basic Health Unit, Phullan Toli, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Phulan Toli,"Phulan Toli
+",30.621444,73.887025,official,https://pshealthpunjab.gov.pk/Home/BHU,13537,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140003,"Basic Health Unit, Raj Garh, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Rehmat Wala,"Raj Garh
+",30.788336,73.8162,official,https://pshealthpunjab.gov.pk/Home/BHU,13536,True,official_directory_requires_location_and_operation_validation
+BHU_0390030030040140001,"Basic Health Unit, Hanif Nagar, Depal Pur, Okara",Okara,Depal Pur,Depal Pur,Jeith pur,"Jeith pur
+",30.715215,73.885733,official,https://pshealthpunjab.gov.pk/Home/BHU,13534,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140018,"Basic Health Unit, Chak No 16/1-A-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,16/1-AL,"16/1-AL
+",30.913196,73.696079,official,https://pshealthpunjab.gov.pk/Home/BHU,13518,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140017,"Basic Health Unit, Chak No 14/1-A-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,14/1-AL,"14/1-AL
+",30.898845,73.666306,official,https://pshealthpunjab.gov.pk/Home/BHU,13517,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140016,"Basic Health Unit, Chak No 2/1-A-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,2/1-L,"2/1-L
+",30.988886,73.690442,official,https://pshealthpunjab.gov.pk/Home/BHU,13516,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140015,"Basic Health Unit, Hussain Garh, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,Husain Gharh,"Husain Gharh
+",30.90546,73.792679,official,https://pshealthpunjab.gov.pk/Home/BHU,13515,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140014,"Basic Health Unit, Chak No 34/1-A-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,34/1-L,"34/1-L
+",30.883968,73.691434,official,https://pshealthpunjab.gov.pk/Home/BHU,13514,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140013,"Basic Health Unit, Chak No 7/1-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,7/1-L,"7/1-L
+",30.798489,73.608746,official,https://pshealthpunjab.gov.pk/Home/BHU,13513,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140012,"Basic Health Unit, Chak No 6/1-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,6/1-L,"6/1-L
+",30.812056,73.624273,official,https://pshealthpunjab.gov.pk/Home/BHU,13512,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140011,"Basic Health Unit, Chak No 18/1-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,18/1-L,"18/1-L
+",30.844696,73.617198,official,https://pshealthpunjab.gov.pk/Home/BHU,13511,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140010,"Basic Health Unit, Chak No 14/1-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,14/1-L,"14/1-L
+",30.815801,73.555559,official,https://pshealthpunjab.gov.pk/Home/BHU,13510,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140009,"Basic Health Unit, Chak No 11/1-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,11/1-L,"11/1-L
+",30.809179,73.577301,official,https://pshealthpunjab.gov.pk/Home/BHU,13509,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140019,"Basic Health Unit, Chak No 26/2-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,26/2-L,"26/2-L
+",30.826993,73.504157,official,https://pshealthpunjab.gov.pk/Home/BHU,13508,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140007,"Basic Health Unit, Chak No 23/2-L, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,23/2-L,"23/2-L
+",30.847561,73.55156,official,https://pshealthpunjab.gov.pk/Home/BHU,13507,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140006,"Basic Health Unit, Chak No 1/1-R-A, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,1/1-R-A,"1/1-R-A
+",30.92845,73.629529,official,https://pshealthpunjab.gov.pk/Home/BHU,13506,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140005,"Basic Health Unit, Chak No 13/1-R, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,13/1-R,"13/1-R
+",30.932346,73.569719,official,https://pshealthpunjab.gov.pk/Home/BHU,13505,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140004,"Basic Health Unit, Daras Dhuliana, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,Dars dhalyana ,"Dars dhalyana 
+",30.965126,73.592858,official,https://pshealthpunjab.gov.pk/Home/BHU,13504,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140003,"Basic Health Unit, Kamman, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,kamman,"kamman
+",30.991828,73.626645,official,https://pshealthpunjab.gov.pk/Home/BHU,13503,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140002,"Basic Health Unit, Bazeeda, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,Bazida,"Bazida
+",31.062927,73.632385,official,https://pshealthpunjab.gov.pk/Home/BHU,13502,True,official_directory_requires_location_and_operation_validation
+BHU_0390030020040140001,"Basic Health Unit, Mupalkay, Renala Khurd, Okara",Okara,Renala Khurd,Renala Khurd,Mupalkey ,"Mupalkey 
+",31.091845,73.609906,official,https://pshealthpunjab.gov.pk/Home/BHU,13501,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140031,"Basic Health Unit, Chak No 16-GD, Okara",Okara,Okara,Okara,18/GD,"16/GD
+",30.93658046,73.45515807,official,https://pshealthpunjab.gov.pk/Home/BHU,13488,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140030,"Basic Health Unit, Chak No 1/4-L, Okara",Okara,Okara,Okara,OKARA CITY," 1/4-L
+",30.825387,73.47476,official,https://pshealthpunjab.gov.pk/Home/BHU,13476,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140029,"Basic Health Unit, Chak No 45/3-R, Okara",Okara,Okara,Okara, 45/3-R.," 45/3-R.
+",30.793106,73.352972,official,https://pshealthpunjab.gov.pk/Home/BHU,13475,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140028,"Basic Health Unit, Chak No 25/2-R, Okara",Okara,Okara,Okara,Satghara,"25/2-R
+",30.874186,73.497998,official,https://pshealthpunjab.gov.pk/Home/BHU,13474,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140027,"Basic Health Unit, Chak No 15/1-R, Okara",Okara,Okara,Okara,15/1-R,"15/1-R
+",30.942121,73.533962,official,https://pshealthpunjab.gov.pk/Home/BHU,13473,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140026,"Basic Health Unit, Kund Bohar, Okara",Okara,Okara,Okara,Lasharian," Kund Bohr
+",31.097483,73.542078,official,https://pshealthpunjab.gov.pk/Home/BHU,13472,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140025,"Basic Health Unit, Lasharian, Okara",Okara,Okara,Okara,Lasharian,"Lasharian
+",31.065147,73.527225,official,https://pshealthpunjab.gov.pk/Home/BHU,13471,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140024,"Basic Health Unit, Chak No 12-GD, Okara",Okara,Okara,Okara,12/GD ,"12/GD 
+",30.977188,73.512753,official,https://pshealthpunjab.gov.pk/Home/BHU,13470,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140023,"Basic Health Unit, Kohla, Okara",Okara,Okara,Okara,Kohla,"Kohla
+",31.029661,73.543038,official,https://pshealthpunjab.gov.pk/Home/BHU,13469,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140022,"Basic Health Unit, Jindraka, Okara",Okara,Okara,Okara,Jandraka,"Jandraka
+",31.06815,73.440058,official,https://pshealthpunjab.gov.pk/Home/BHU,13468,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140021,"Basic Health Unit, Joota, Okara",Okara,Okara,Okara, Joota," Joota
+",31.041613,73.454348,official,https://pshealthpunjab.gov.pk/Home/BHU,13467,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140020,"Basic Health Unit, Chak No 24-GD, Okara",Okara,Okara,Okara,24/GD,"24/GD
+",30.896885,73.409776,official,https://pshealthpunjab.gov.pk/Home/BHU,13466,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140019,"Basic Health Unit, Miana Thatha , Okara",Okara,Okara,Okara,Jaboka," Miana Thata
+",31.001551,73.437676,official,https://pshealthpunjab.gov.pk/Home/BHU,13465,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140018,"Basic Health Unit, Jaboka, Okara",Okara,Okara,Okara,Jaboka,"Jaboka
+",30.961251,73.449135,official,https://pshealthpunjab.gov.pk/Home/BHU,13464,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140017,"Basic Health Unit, Chak No 21-GD, Okara",Okara,Okara,Okara,32/2-R,"21/GD 
+",30.867966,73.405607,official,https://pshealthpunjab.gov.pk/Home/BHU,13463,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140016,"Basic Health Unit, Chak No 32/2-R, Okara",Okara,Okara,Okara, 32/2-R," 32/2-R
+",30.858327,73.427875,official,https://pshealthpunjab.gov.pk/Home/BHU,13462,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140015,"Basic Health Unit, Chak No 53/2-L, Okara",Okara,Okara,Okara, 53/2-L ," 53/2-L 
+",30.794473,73.459365,official,https://pshealthpunjab.gov.pk/Home/BHU,13461,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140014,"Basic Health Unit, Chak No 32/2-L, Okara",Okara,Okara,Okara, 32/2-L," 32/2-L
+",30.739021,73.53157,official,https://pshealthpunjab.gov.pk/Home/BHU,13460,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140013,"Basic Health Unit, Chak No 44/2-L, Okara",Okara,Okara,Okara,44/2-L,"44/2-L 
+",30.712007,73.466976,official,https://pshealthpunjab.gov.pk/Home/BHU,13459,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140012,"Basic Health Unit, Chak No 23/4-L, Okara",Okara,Okara,Okara,27/4-L," 23/4-L
+",30.659566,73.355983,official,https://pshealthpunjab.gov.pk/Home/BHU,13458,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140011,"Basic Health Unit, Chak No 39/2-L, Okara",Okara,Okara,Okara,27/4-L," 39/2-L 
+",30.6952,73.447552,official,https://pshealthpunjab.gov.pk/Home/BHU,13457,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140010,"Basic Health Unit, Chak No 38/4-L, Okara",Okara,Okara,Okara,40A/4-L,"38/4-L
+",30.566851,73.357399,official,https://pshealthpunjab.gov.pk/Home/BHU,13456,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140009,"Basic Health Unit, Chak No 4/4-L, Okara",Okara,Okara,Okara,4/4-L,"4/4-L
+",30.775931,73.422498,official,https://pshealthpunjab.gov.pk/Home/BHU,13455,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140008,"Basic Health Unit, Chak No 40/3-R, Okara",Okara,Okara,Okara,40/3R,"40/3-R 
+",30.824901,73.3752,official,https://pshealthpunjab.gov.pk/Home/BHU,13454,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140007,"Basic Health Unit, Chak No 52/3-R, Okara",Okara,Okara,Okara,52/3-R,"52/3-R
+",30.801094,73.296923,official,https://pshealthpunjab.gov.pk/Home/BHU,13453,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140006,"Basic Health Unit, Chak No 48/3-R, Okara",Okara,Okara,Okara,48/3-R,"48/3-R
+",30.821875,73.348626,official,https://pshealthpunjab.gov.pk/Home/BHU,13452,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140005,"Basic Health Unit, Burj Jeway Khan, Okara",Okara,Okara,Okara, Burj Jeway Khan," Burj Jeway Khan
+",30.877193,73.281394,official,https://pshealthpunjab.gov.pk/Home/BHU,13451,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140004,"Basic Health Unit, Mardani, Okara",Okara,Okara,Okara,Sheikhu Sharif,"Murdani
+",30.99072,73.397435,official,https://pshealthpunjab.gov.pk/Home/BHU,13450,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140003,"Basic Health Unit, Fateh Pur, Okara",Okara,Okara,Okara,Fateh Pur,"Fateh Pur
+",30.952066,73.297417,official,https://pshealthpunjab.gov.pk/Home/BHU,13449,True,official_directory_requires_location_and_operation_validation
+BHU_0390030010040140001,"Basic Health Unit, Akber, Okara",Okara,Okara,Okara, Akber," Akber
+",30.893558,73.285448,official,https://pshealthpunjab.gov.pk/Home/BHU,13448,True,official_directory_requires_location_and_operation_validation

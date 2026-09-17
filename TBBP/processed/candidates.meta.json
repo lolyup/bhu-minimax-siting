@@ -1,0 +1,6 @@
+{
+  "grid_m": 500,
+  "existing": 145,
+  "candidates": 1641,
+  "rule": "Binary built-up value at grid point; land ownership and capacity not established"
+}

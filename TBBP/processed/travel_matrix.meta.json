@@ -1,0 +1,25 @@
+{
+  "road_sha256": "1bcff0f34aea3e7f0adce29b3d8d2b52d8b8c3ec98f2f717d0c0b37c3aa13746",
+  "direction": "demand_to_facility",
+  "edge_units": "seconds",
+  "matrix_units": "minutes",
+  "snapping": {
+    "candidates": {
+      "max_snap_m": 1000,
+      "connector_kph": 5,
+      "max_demand_snap_m": 3655.5996530689995,
+      "max_site_snap_m": 3352.5010222332166,
+      "rejected_demand_snaps": 447,
+      "rejected_site_snaps": 41
+    },
+    "actual": {
+      "max_snap_m": 1000,
+      "connector_kph": 5,
+      "max_demand_snap_m": 3655.5996530689995,
+      "max_site_snap_m": 2116.800161728907,
+      "rejected_demand_snaps": 447,
+      "rejected_site_snaps": 7
+    }
+  },
+  "validation_status": "modelled_not_empirically_validated"
+}

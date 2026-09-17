@@ -1,0 +1,8 @@
+{
+  "nodes": 176621,
+  "edges": 458365,
+  "removed_outside_pakistan": 19554,
+  "routing_region": "Pakistan only",
+  "retain_all_components": true,
+  "note": "Speeds are modelled from OSM tags and road-class imputation, not observed traffic."
+}

@@ -1,5 +1,12 @@
 # Person A handoff
 
+> Historical A-only handoff (7 September). Superseded by the full-study
+> [implementation](../reports/IMPLEMENTATION.md), [results](../reports/RESULTS.md)
+> and [review checklist](../reports/REVIEW_CHECKLIST.md). The user subsequently
+> authorised both A and B work. `integrity.json` documents only the earlier
+> A-only installation; `data/` contains the earlier 120-record snapshot.
+> Current data lives in `interim/` and `processed/`, with expanded buffer coverage.
+
 Work is limited to `src/facilities/a*.py`, `src/solve/a*.py`, `tests/person_a/`,
 and this `person_a/` folder. Person B's terrain/evaluate files,
 schema, helpers, requirements and joint J1/J2 modules are unchanged.

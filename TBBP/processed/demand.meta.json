@@ -1,0 +1,14 @@
+{
+  "grid_m": 500,
+  "population_year": 2020,
+  "builtup_year": 2021,
+  "retained_population": 7622712.0,
+  "centroid_inside_grid_population": 7622872.0,
+  "excluded_low_population": 160.48509216308594,
+  "rwi_tercile_cutpoints": [
+    0.056,
+    0.628
+  ],
+  "method": "GDAL sum resampling onto metric grid; centroid boundary assignment",
+  "warning": "Reprojection is not mathematically exact aggregation; boundary-cell inclusion uses centroids. Wealth ties remain together."
+}

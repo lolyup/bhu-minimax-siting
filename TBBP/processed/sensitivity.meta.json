@@ -1,0 +1,10 @@
+{
+  "problem_sha256": "59935b49f0dc5e0777cfeb6cc78adb836bd5ceb8a73318473da227e4af79d6c2",
+  "baseline_threshold_min": 20,
+  "time_limit_s": 120,
+  "caveats": [
+    "Uniform population scaling leaves percentage coverage and siting optimum unchanged; it is not a spatial uncertainty test.",
+    "Speed scenarios conservatively scale total route time, including snap connectors.",
+    "Reported best-feasible gaps are not certified optimal gaps when status is FEASIBLE."
+  ]
+}
