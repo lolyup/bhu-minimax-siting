@@ -1,0 +1,87 @@
+{
+  "noncoverage": {
+    "attachment_rejected": {
+      "cells": 185,
+      "population": 52641.43532085419
+    },
+    "attached_no_finite_route": {
+      "cells": 29,
+      "population": 36270.24000835419
+    },
+    "finite_route_over_20": {
+      "cells": 132,
+      "population": 37250.4067773819
+    },
+    "covered": {
+      "cells": 5278,
+      "population": 7496549.776623249
+    }
+  },
+  "rejected_is_subset_of_no_finite_route": true,
+  "no_finite_route_population": 88911.67532920837,
+  "sites": {
+    "total": 1641,
+    "existing": 145,
+    "existing_attached": 143,
+    "new_total": 1496,
+    "new_attached": 1486,
+    "all_attached": 1629,
+    "existing_rejected": [
+      {
+        "site_id": 47,
+        "fac_id": "BHU_0350010040040140002"
+      },
+      {
+        "site_id": 129,
+        "fac_id": "BHU_0350060010040140004"
+      }
+    ]
+  },
+  "wealth": {
+    "lower_group_population": 806439.3944120407,
+    "lower_group_cells": 1888,
+    "lower_group_population_share": 0.10579429071406832,
+    "missing_rwi": 0,
+    "missing_tercile": 0,
+    "definition": "Nearest RWI point; local retained-cell count quantiles, not population weighted; equal values kept together."
+  },
+  "warning": "Diagnostic categories describe this model, not independently confirmed causes of isolation.",
+  "solver_bound_gaps": {
+    "k1_robust_speed_t15": 0.0,
+    "k1_tiebreak_speed_t15": 0.0,
+    "k1_robust_speed_t20": 0.0,
+    "k1_tiebreak_speed_t20": 0.0,
+    "k1_robust_speed_t30": 0.0,
+    "k1_tiebreak_speed_t30": 0.0,
+    "k1_robust_joint_stress": 0.21046708206267795,
+    "k3_robust_speed_t15": 0.0,
+    "k3_tiebreak_speed_t15": 0.00029682729109481443,
+    "k3_robust_speed_t20": 3.637978807091713e-12,
+    "k3_tiebreak_speed_t20": 6.926558125996962e-05,
+    "k3_robust_speed_t30": 0.0,
+    "k3_tiebreak_speed_t30": 0.0,
+    "k3_robust_joint_stress": 1.1145017463895783,
+    "k5_robust_speed_t15": 0.0,
+    "k5_tiebreak_speed_t15": 0.0002968261032947339,
+    "k5_robust_speed_t20": 1.8189894035458565e-12,
+    "k5_tiebreak_speed_t20": 0.00010607363219605759,
+    "k5_robust_speed_t30": 0.0,
+    "k5_tiebreak_speed_t30": 0.0,
+    "k5_robust_joint_stress": 7.275957614183426e-12
+  },
+  "large_gain_case": {
+    "site_ids": [
+      1230
+    ],
+    "cells": 241,
+    "population": 991982.3132781982,
+    "by_tehsil": {
+      "Model Town": 991982.3132781982,
+      "Raiwind": 0.0,
+      "Kasur": 0.0,
+      "Pattoki": 0.0,
+      "Kot Radha Kishan": 0.0
+    },
+    "interpretation": "Geographic threshold crossing only; unlimited capacity, not patients served."
+  }
+}

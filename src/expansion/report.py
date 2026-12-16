@@ -15,6 +15,8 @@ def md(frame):
 
 def run(root):
     root=Path(root); out=root/'expansion'; figdir=out/'figures'; figdir.mkdir(exist_ok=True)
+    from src.expansion.publication_audit import run as audit_run
+    audit=audit_run(root)
     d,s,f,road,connector,ds,ss=load(root); pop=d['pop'].to_numpy(float)
     existing=np.flatnonzero(bools(s.is_existing))
     cases=pd.read_csv(out/'scenario_solutions.csv'); ev=pd.read_csv(out/'cross_evaluation.csv')
@@ -86,6 +88,8 @@ def run(root):
     brief=primary[['budget','best_nominal_tiebreak_worst_regret','robust_worst_regret','reference_cost_of_robustness']]
     full=robust[['budget','threshold_min','reference_worst_regret','best_nominal_tiebreak_worst_regret','robust_worst_regret','reference_cost_of_robustness']]
     equity=ev[(ev.plan.isin(['k3_tiebreak_speed_t20','k3_robust_speed_t20'])) & (ev.scenario=='t20_s100')][['plan','additional_population','poorest_additional_population','poorest_coverage']]
+    equity=equity.copy()
+    equity['lower_wealth_share_of_gain_pct']=100*equity.poorest_additional_population/equity.additional_population.replace(0,np.nan)
     geography=pd.read_csv(out/'tehsil_evaluation.csv')
     geography=geography[(geography.plan=='k3_robust_speed_t20') & (geography.scenario=='t20_s100')][['tehsil','additional_population','coverage']]
     main=primary[primary.budget==3].iloc[0]
@@ -102,12 +106,13 @@ def run(root):
 We hold {len(existing)} recorded BHUs fixed and optimise additions of one, three or five facilities across five tehsils.
 Three service targets (15, 20 and 30 minutes) and three road-speed multipliers (0.75, 1 and 1.25) create 27 budget–scenario combinations.
 We compare greedy expansion, scenario-specific integer optima and minimax-regret expansion. We additionally find the most robust plan among nominally optimal ties, so arbitrary solver tie-breaking is not mistaken for an unavoidable trade-off.
-All scenario, robust and tie-break optima certified: **{all_good}**.
+All scenario, robust and tie-break runs reported solver status OPTIMAL: **{all_good}**, subject to solver tolerances, not a claim of literal zero bound gaps.
 The study evaluates {len(plans)} plans in nine travel scenarios ({len(ev)} cross-evaluations).
 
 At the 20-minute target with three additions, the best nominal-optimal tie has a worst-case shortfall of {main.best_nominal_tiebreak_worst_regret:,.0f} additional people against the speed-specific optima.
 The unconstrained minimax plan reduces this to {main.robust_worst_regret:,.0f}, a reduction of {reduction:,.0f}, while giving up {main.reference_cost_of_robustness:,.0f} additional people under baseline speeds.
 These are modelled coverage differences, not observed patients, avoided illness or predicted utilisation.
+The regret reduction is {100*reduction/main.best_nominal_tiebreak_worst_regret:.1f}%, while the baseline sacrifice is {100*main.reference_cost_of_robustness/main.reference_gain:.1f}% of achievable expansion gain. The robust plan is preferred only under the stated absolute worst-regret criterion.
 
 ## 1. Scope and inputs
 
@@ -117,6 +122,8 @@ Candidate built-up locations use WorldCover 2021. Roads and the official facilit
 There are {design['eligible_new_candidates']} eligible new grid candidates after the 1 km segment-attachment screen.
 All existing facilities, including external-buffer clinics, remain fixed. No closures or relocations are proposed.
 Poorest-group outcomes use nearest-point relative wealth, not measured household poverty or transport ownership.
+The group is defined by the lowest local retained-cell RWI tercile, not national or population-weighted thirds. Equal values stay together. It contains {audit['wealth']['lower_group_cells']:,} cells and {audit['wealth']['lower_group_population']:,.0f} people ({100*audit['wealth']['lower_group_population_share']:.2f}% of retained population). The frozen inputs contain {audit['wealth']['missing_tercile']} missing group assignments; no population is dropped for missing group labels. The original nearest-point assignment has no documented missing-RWI imputation rule; future inputs require a fresh missing-value check.
+The budgets are independent alternatives, not a nested phased rollout.
 
 ## 2. Corrected routing and version change
 
@@ -128,6 +135,8 @@ Partial edge costs are proportional to projected geometric length; within-edge s
 
 At baseline speeds and 20 minutes, existing recorded facilities cover **{100*change['v2_actual_coverage']:.2f}%** of retained population under version 2.
 Rejected demand attachments: **{change['v2_rejected_demand_cells']}**. Population with no finite route to an actual clinic: **{change['v2_unreachable_actual_population']:,.0f}**.
+The no-finite-route count INCLUDES {audit['noncoverage']['attachment_rejected']['population']:,.0f} people with rejected attachments. The mutually exclusive remaining categories are {audit['noncoverage']['attached_no_finite_route']['population']:,.0f} attached people without a finite route and {audit['noncoverage']['finite_route_over_20']['population']:,.0f} people with a finite route exceeding 20 minutes. These are model classifications, not confirmed causes of isolation.
+The 1,629 attached-site total comprises 143 attached existing sites plus 1,486 eligible new sites. Two of the 145 existing records fail the 1 km attachment rule and remain fixed with no modelled coverage; this is NOT a coordinate deduplication. Their IDs are in publication_audit.json.
 See baseline_version_comparison.json for the comparison to version 1. A changed estimate is not a real improvement in healthcare.
 The older 98.74% actual/achievable ratio concerns a relocation model with different routing and must not be substituted for this expansion study's findings.
 
@@ -154,6 +163,8 @@ Different coordinates are not evidence of worse performance; cross-evaluation an
 
 All gains are additional people beyond the fixed inventory. Greedy gaps are percentages of achievable additional gain, not total population.
 Across all 27 cases, the largest observed greedy gap is {cases.greedy_gap_pct.max():.3f}%; greedy matches the optimum in {int((cases.greedy_gap_pct.abs()<1e-6).sum())} cases. This is an empirical comparison on these inputs, not a new approximation guarantee.
+The nine one-site cases are necessarily exact for exhaustive marginal-gain greedy. The informative multi-site comparison is {int(((cases.budget>1)&(cases.greedy_gap_pct.abs()<1e-6)).sum())} matches out of 18.
+At 15 minutes and speed x0.75, one site adds {audit['large_gain_case']['population']:,.0f} modelled people across {audit['large_gain_case']['cells']} cells, all in Model Town in the real-data run. This is a hard-threshold geographic result with unlimited facility capacity, NOT a claim that one BHU can serve that many people.
 
 ## 5. Primary robustness results at 20 minutes
 
@@ -168,6 +179,7 @@ For one addition, inspect whether the robust site's baseline gain is zero: a min
 
 The difference between the raw-reference and best-tie columns shows how much apparent fragility was just arbitrary tie selection.
 The difference between best-tie and robust columns is the remaining speed-robustness trade-off. Zero differences are genuine findings, not failures to find a dramatic effect.
+Full minimax improves on the best nominal-optimal tie in {int((robust.robust_reduction_vs_best_nominal_tiebreak>1e-3).sum())} of nine fixed-target comparisons. Robustness applies only to the three specified speed scenarios, not every intermediate speed or spatially varying congestion. Percentage regret was evaluated as an output metric, not optimised as an alternative objective.
 
 ## 7. Equity, geography and shortlist
 
@@ -176,6 +188,8 @@ Equity is evaluated, NOT constrained in the objective. A robust total-population
 For three additions at the 20-minute target and baseline speeds (coverage columns are fractions):
 
 {md(equity.round(4))}
+
+In the real-data three-site comparison, the lower-wealth share of gain is 96.5% for the robust plan versus 76.5% for the best nominal-optimal tie. However, the robust plan reaches fewer lower-wealth people in absolute terms (10,683 versus 14,735) and yields lower group coverage (89.54% versus 90.04%). A larger share of a smaller gain is not an unqualified equity improvement.
 
 The robust plan's geographic breakdown in the same scenario:
 
@@ -202,6 +216,8 @@ Maps use the same geographic extent. Existing facilities are grey, nominal-optim
 Run python -m src.expansion.run --route --replay from the project directory to rebuild version 2 from existing prepared inputs.
 Omit --route to reuse the routing file with identifier/geometry checks; this does not refresh the road snapshot. Checkpoints are invalidated when routing, population, design or solver code changes.
 verification.json records hashes, environment, all saved-score checks and fresh-directory analytical replay of the three-site, 20-minute speed study.
+The primary robust regret bound gap is effectively zero; the maximum saved robust/tie bound gap is {max(audit['solver_bound_gaps'].values()):.6f} modelled people in a secondary joint-stress case. Scenario-optimal status comes from SCIP; the original scenario wrapper substitutes the attained objective for its upper bound after OPTIMAL, so its zero stored gap is not an independent raw-bound check.
+The small review ZIP is an output bundle, not a runnable research package. Use the repository or the separate reproducibility archive for code, tests, prepared spatial inputs and routing_v2.npz. Frozen-input replay, route rebuilding and source-data refresh are separate operations.
 The old raw-data provenance and source attributions remain in reports/SOURCES.md and processed/reproducibility.json.
 The contribution is a reproducible local expansion comparison and measured robustness trade-offs, not a new optimisation method.
 
@@ -236,10 +252,14 @@ Before an externally actionable recommendation, this model still needs facility/
     (out/'REVIEW_CHECKLIST.md').write_text(checklist,encoding='utf-8')
     style='body{font:17px/1.6 system-ui;color:#20313e;background:#f5f7f9;margin:0}main{max-width:1100px;margin:auto;padding:36px 24px}h1{font-size:42px;line-height:1.15}h2{margin-top:36px}.warning{padding:20px;background:#fff0d9;border-left:5px solid #bc5e32}table{border-collapse:collapse;font-size:14px;background:white}td,th{padding:10px;border-bottom:1px solid #dae1e6;text-align:left}.scroll{overflow:auto}svg{width:100%;height:auto}figure{margin:25px 0;background:white;padding:12px}a{color:#246b82}.metric{font-size:23px;font-weight:600}footer{font-size:14px;margin-top:40px}'
     body=f'<h1>Where should the next BHUs go?</h1><p>Reliable expansion planning for the Lahore–Kasur corridor</p><div class="warning"><strong>Exploratory computational study—not field-validated.</strong> 2020 population, 2021 built-up land and 2026 road/inventory snapshots. Candidate sites are not approved construction locations.</div><h2>The finding: robustness has a price</h2><p class="metric">For three additions at a 20-minute target: worst speed regret falls from {main.best_nominal_tiebreak_worst_regret:,.0f} to {main.robust_worst_regret:,.0f} people, compared with the best nominal-optimal tie.</p><p>The robust plan sacrifices {main.reference_cost_of_robustness:,.0f} additional people at baseline speeds. These are modelled population coverage differences, not patients treated.</p><h2>What was tested</h2><p>Three budgets × three targets × three speed assumptions: 27 cases. Existing clinics remain open. We compare greedy, exact and minimax plans, and explicitly check equally optimal baseline alternatives. All optima certified: {all_good}.</p>'
-    body+='<h2>20-minute speed robustness</h2><div class="scroll">'+brief.round(1).to_html(index=False,border=0)+'</div>'
+    body=body.replace('All optima certified:', 'All solver statuses OPTIMAL within tolerances:')
+    body+=f'<p>This is a {100*reduction/main.best_nominal_tiebreak_worst_regret:.1f}% regret reduction at a cost of {100*main.reference_cost_of_robustness/main.reference_gain:.1f}% of baseline expansion gain. Robustness covers only the three tested speeds.</p>'
+    body+='<h2>20-minute speed robustness</h2><div class="scroll">'+brief.rename(columns={'budget':'New BHUs','best_nominal_tiebreak_worst_regret':'Best nominal tie regret (people)','robust_worst_regret':'Robust regret (people)','reference_cost_of_robustness':'Baseline gain sacrificed (people)'}).round(1).to_html(index=False,border=0)+'</div>'
     for name,title in [('baseline_coverage','The baseline depends on assumptions'),('robust_regret','Separate arbitrary ties from real trade-offs'),('twenty_minute_tradeoff','How each plan performs across speeds'),('candidate_maps','Model candidates, not approved sites')]:
         svg=(figdir/f'{name}.svg').read_text(encoding='utf-8'); svg=svg[svg.index('<svg'):]
-        body+=f'<h2>{title}</h2><figure>{svg}</figure>'
+        svg=svg.replace('<svg ',f'<svg role="img" aria-label="{html.escape(title)}" ',1)
+        body+=f'<h2>{title}</h2><figure>{svg}</figure><p><a href="figures/{name}.png">Open full-size figure</a></p>'
     body+=f'<h2>Routing correction</h2><p>Points now attach along eligible road segments with directional partial-edge costs. Existing 20-minute coverage is {100*change["v2_actual_coverage"]:.2f}% under the new model. This is a revised estimate, not an actual service improvement. Straight connectors, entrance access and facility records still need independent validation.</p><h2>Limits</h2><p>No capacity, staffing, costs, observed congestion, land availability or patient behaviour is represented. Absolute worst-case regret is one risk preference, not an objectively correct policy. Robustness does not guarantee fairness. The study is not methodologically unprecedented.</p><p>Read REPORT.md, REVIEW_CHECKLIST.md, verification.json and the CSV results alongside this page. The original relocation study is a separate historical version.</p><footer>Data: WorldPop; © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium; OpenStreetMap contributors, ODbL; Punjab Health Department; OCHA/HDX; Meta RWI. Full sources and licence notes are in reports/SOURCES.md. No external scripts or paid services.</footer>'
+    body+='<p><a href="REPORT.md">Full report</a> | <a href="REVIEW_CHECKLIST.md">Review checklist</a> | <a href="cross_evaluation.csv">All scenario results</a> | <a href="https://github.com/lolyup/TBBP">Code and source documentation</a></p>'
     (out/'index.html').write_text(f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BHU expansion: robust planning</title><style>{style}</style></head><body><main>{body}</main></body></html>',encoding='utf-8')
     return out/'REPORT.md'

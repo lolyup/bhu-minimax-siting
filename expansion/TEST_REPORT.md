@@ -1,5 +1,9 @@
 # Verification record — 17 September 2026
 
+Publication revision retested on 18 September 2026: **38 passed**, with 28
+dependency deprecation warnings. The report generator now executes the
+publication bookkeeping audit; the full frozen-input replay also passes.
+
 Command: `python -m pytest -q`, from the nested TBBP project directory.
 
 **38 tests passed**, with 26 dependency deprecation warnings and no failures.

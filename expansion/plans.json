@@ -25,7 +25,7 @@
         1230
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.021059599999716738
+      "runtime_s": 0.029440800004522316
     },
     "k1_exact_t20_s075": {
       "budget": 1,
@@ -51,7 +51,7 @@
         1097
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.020443900000827853
+      "runtime_s": 0.02710279999882914
     },
     "k1_exact_t30_s075": {
       "budget": 1,
@@ -77,7 +77,7 @@
         935
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.020964100000128383
+      "runtime_s": 0.027506200000061654
     },
     "k1_exact_t15_s100": {
       "budget": 1,
@@ -103,7 +103,7 @@
         1126
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.02277689999937138
+      "runtime_s": 0.03253969999786932
     },
     "k1_exact_t20_s100": {
       "budget": 1,
@@ -129,7 +129,7 @@
         935
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.020632899999327492
+      "runtime_s": 0.02694970001175534
     },
     "k1_exact_t30_s100": {
       "budget": 1,
@@ -155,7 +155,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.02367720000074769
+      "runtime_s": 0.02704360001371242
     },
     "k1_exact_t15_s125": {
       "budget": 1,
@@ -181,7 +181,7 @@
         407
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.02085570000053849
+      "runtime_s": 0.027116199998999946
     },
     "k1_exact_t20_s125": {
       "budget": 1,
@@ -207,7 +207,7 @@
         935
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.019995299999209237
+      "runtime_s": 0.026070400010212325
     },
     "k1_exact_t30_s125": {
       "budget": 1,
@@ -233,7 +233,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.02040330000090762
+      "runtime_s": 0.02554010000312701
     },
     "k1_robust_speed_t15": {
       "budget": 1,
@@ -513,7 +513,7 @@
         1230
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.0686268999997992
+      "runtime_s": 0.07707440000376664
     },
     "k3_exact_t20_s075": {
       "budget": 3,
@@ -547,7 +547,7 @@
         1097
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.06307999999989988
+      "runtime_s": 0.08003959999768995
     },
     "k3_exact_t30_s075": {
       "budget": 3,
@@ -581,7 +581,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.06367829999908281
+      "runtime_s": 0.08152539998991415
     },
     "k3_exact_t15_s100": {
       "budget": 3,
@@ -615,7 +615,7 @@
         1126
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.0655771999990975
+      "runtime_s": 0.07842679999885149
     },
     "k3_exact_t20_s100": {
       "budget": 3,
@@ -649,7 +649,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.06071749999864551
+      "runtime_s": 0.07441659999312833
     },
     "k3_exact_t30_s100": {
       "budget": 3,
@@ -683,7 +683,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.06077270000059798
+      "runtime_s": 0.07885999999416526
     },
     "k3_exact_t15_s125": {
       "budget": 3,
@@ -717,7 +717,7 @@
         1632
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.06050649999997404
+      "runtime_s": 0.0811495000089053
     },
     "k3_exact_t20_s125": {
       "budget": 3,
@@ -751,7 +751,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.06026239999846439
+      "runtime_s": 0.08710639999480918
     },
     "k3_exact_t30_s125": {
       "budget": 3,
@@ -785,7 +785,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.06065100000159873
+      "runtime_s": 0.09299540000210982
     },
     "k3_robust_speed_t15": {
       "budget": 3,
@@ -1115,7 +1115,7 @@
         1626
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.1005328000010195
+      "runtime_s": 0.14811789999657776
     },
     "k5_exact_t20_s075": {
       "budget": 5,
@@ -1157,7 +1157,7 @@
         1632
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.10034749999977066
+      "runtime_s": 0.14368809999723453
     },
     "k5_exact_t30_s075": {
       "budget": 5,
@@ -1199,7 +1199,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.10427729999901203
+      "runtime_s": 0.13350740000896621
     },
     "k5_exact_t15_s100": {
       "budget": 5,
@@ -1241,7 +1241,7 @@
         1620
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.10143369999968854
+      "runtime_s": 0.1415456999966409
     },
     "k5_exact_t20_s100": {
       "budget": 5,
@@ -1283,7 +1283,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.10056489999988116
+      "runtime_s": 0.13439320000179578
     },
     "k5_exact_t30_s100": {
       "budget": 5,
@@ -1325,7 +1325,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.1006850999983726
+      "runtime_s": 0.1317892000079155
     },
     "k5_exact_t15_s125": {
       "budget": 5,
@@ -1367,7 +1367,7 @@
         1632
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.10080530000050203
+      "runtime_s": 0.12460619999910705
     },
     "k5_exact_t20_s125": {
       "budget": 5,
@@ -1409,7 +1409,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.10126540000055684
+      "runtime_s": 0.12648489999992307
     },
     "k5_exact_t30_s125": {
       "budget": 5,
@@ -1451,7 +1451,7 @@
         1630
       ],
       "solver_status": "GREEDY",
-      "runtime_s": 0.1003075999997236
+      "runtime_s": 0.12375040000188164
     },
     "k5_robust_speed_t15": {
       "budget": 5,

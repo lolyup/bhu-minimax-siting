@@ -1,6 +1,14 @@
 # The Raiwind Transect
 
+> **Preprint (SSRN):** [Where should the Next Basic Health Units Go? Minimax-regret Site Selection under Travel-Time Uncertainty in the Lahore-Kasur Corridor, Pakistan](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7666241)
+
 ## Current release: BHU expansion under travel uncertainty (version 2)
+
+The revised [research paper](publication/BHU_Expansion_Lahore_Kasur.pdf)
+is the main narrative. See the [response to critiques](publication/REVIEW_RESPONSE.md)
+and [reproduction guide](publication/REPRODUCE.md). It retains the original
+question and scenario design; the publication revision clarifies the routing
+accounting, equity interpretation and numerical tolerances.
 
 **Where should the next BHUs go?** Keep all 145 recorded clinics fixed and
 compare additions of 1, 3 or 5 across 15/20/30-minute targets and road-speed
@@ -42,7 +50,7 @@ Similarity to an objective does not establish government intent.
 
 ### Reproduce (Python 3.11)
 
-From the nested `TBBP` directory, install `requirements.txt` and
+From the repository root, install `requirements.txt` and
 `requirements-person-a.txt`. No API key or paid service is needed.
 
 ```bash

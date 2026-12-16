@@ -1,1 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
 .DS_Store
+.env
+cache/
+
+raw/*
+interim/*
+processed/*
+!raw/.gitkeep
+!interim/.gitkeep
+!processed/.gitkeep
